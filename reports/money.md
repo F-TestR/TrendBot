@@ -2,85 +2,85 @@
 
 Estimated from RoWatcher's revenue model over the last 7 days; games with 400+ concurrent players.
 
-**2,300 games** with 400+ players · median **$17K/month** · median **$11** per concurrent player per month
+**2,409 games** with 400+ players · median **$16K/month** · median **$11** per concurrent player per month
 
 **By genre** (typical game · a top-quartile game · $ per player):
-- **Simulation** — $21K · $54K · **$14**/player (881)
-- **Puzzle** — $14K · $26K · **$13**/player (29)
-- **RPG** — $18K · $38K · **$12**/player (73)
-- **Party & Casual** — $18K · $36K · **$12**/player (117)
-- **Survival** — $16K · $42K · **$11**/player (294)
-- **Obby & Platformer** — $12K · $27K · **$11**/player (168)
-- **Action** — $16K · $50K · **$11**/player (214)
-- **Roleplay & Avatar Sim** — $17K · $49K · **$10**/player (147)
+- **Simulation** — $20K · $53K · **$13**/player (928)
+- **Puzzle** — $12K · $26K · **$13**/player (32)
+- **RPG** — $18K · $38K · **$12**/player (75)
+- **Party & Casual** — $17K · $36K · **$11**/player (120)
+- **Survival** — $15K · $41K · **$11**/player (304)
+- **Obby & Platformer** — $11K · $28K · **$11**/player (175)
+- **Action** — $15K · $50K · **$10**/player (232)
+- **Roleplay & Avatar Sim** — $17K · $45K · **$9.92**/player (155)
 
 **By mechanic** ($ per player, best first):
-- **Disasters / survival** — $23K typical · **$15**/player (43)
-- **Fishing / farming** — $18K typical · **$15**/player (39)
-- **Jobs / work sim** — $18K typical · **$15**/player (18)
-- **Fashion / makeup** — $30K typical · **$15**/player (11)
+- **Disasters / survival** — $23K typical · **$15**/player (45)
+- **Fishing / farming** — $17K typical · **$15**/player (40)
+- **Steal / brainrot** — $27K typical · **$15**/player (50)
+- **Jobs / work sim** — $18K typical · **$14**/player (18)
+- **Fashion / makeup** — $30K typical · **$14**/player (11)
+- **Tycoon / sell stuff** — $27K typical · **$14**/player (79)
 - **Anomaly / night shift** — $16K typical · **$14**/player (10)
-- **Tycoon / sell stuff** — $27K typical · **$14**/player (77)
-- **Steal / brainrot** — $28K typical · **$14**/player (50)
-- **Merge / clicker** — $20K typical · **$14**/player (17)
+- **Merge / clicker** — $18K typical · **$14**/player (18)
 
 **By size** (concurrent players):
-- **400–1K** — $7.3K typical · $13K top-quartile · $9.75/player (757)
-- **1K–5K** — $21K typical · $41K top-quartile · $12/player (1239)
-- **5K–20K** — $127K typical · $201K top-quartile · $15/player (245)
-- **20K–100K** — $405K typical · $578K top-quartile · $12/player (50)
-- **100K+** — $1.5M typical · $1.9M top-quartile · $6.17/player (9)
+- **400–1K** — $7.0K typical · $12K top-quartile · $9.53/player (819)
+- **1K–5K** — $20K typical · $40K top-quartile · $11/player (1277)
+- **5K–20K** — $126K typical · $200K top-quartile · $15/player (252)
+- **20K–100K** — $402K typical · $578K top-quartile · $12/player (52)
+- **100K+** — $1.6M typical · $1.9M top-quartile · $6.31/player (9)
 
 **Best earners per player** (1K+ players):
-- [🌊] Steal Eggs From Tsunami! — **$60**/player · $96K/month · 1.6K players · Simulation
-- [🐔UPD] Run A Farm! — **$58**/player · $140K/month · 2.4K players · Simulation
-- [🌌] Jump for Cases🎲 — **$57**/player · $127K/month · 2.2K players · Simulation
-- 🍦Cozy Lucky Scoop Order — **$57**/player · $113K/month · 2.0K players · Simulation
-- Save Eggs and Survive — **$57**/player · $67K/month · 1.2K players · Survival
-- DONT SPLASH — **$57**/player · $558K/month · 9.8K players · Obby & Platformer
+- [🌌] Jump for Cases🎲 — **$59**/player · $126K/month · 2.1K players · Simulation
+- [🐔UPD] Run A Farm! — **$57**/player · $139K/month · 2.4K players · Simulation
+- 🍦Cozy Lucky Scoop Order — **$57**/player · $111K/month · 1.9K players · Simulation
+- Save Eggs and Survive — **$56**/player · $65K/month · 1.2K players · Survival
+- DONT SPLASH — **$56**/player · $545K/month · 9.7K players · Obby & Platformer
+- Ragdoll Sandbox — **$55**/player · $140K/month · 2.6K players · Simulation
+- [CHAPTER 3] Flat the Mountain — **$53**/player · $147K/month · 2.8K players · Simulation
 - [❄️] +1 Gun Forge — **$52**/player · $104K/month · 2.0K players · Simulation
-- [CHAPTER 3] Flat the Mountain — **$51**/player · $150K/month · 2.9K players · Simulation
-- God Simulator 🌋  — **$51**/player · $54K/month · 1.1K players · Simulation
-- [🎉UPD] Anime Dice — **$50**/player · $230K/month · 4.6K players · Simulation
-- [❄️EVENT] Night Rider 🏍️ — **$50**/player · $123K/month · 2.4K players · Simulation
-- [🎄XMAS] Harpoon a Fish — **$50**/player · $142K/month · 2.9K players · Simulation
+- God Simulator 🌋  — **$52**/player · $53K/month · 1.0K players · Simulation
+- [🎉UPD] Anime Dice — **$52**/player · $223K/month · 4.3K players · Simulation
+- [🎄XMAS] Harpoon a Fish — **$51**/player · $140K/month · 2.7K players · Simulation
+- Steal A Balut — **$51**/player · $196K/month · 3.9K players · Simulation
+- +1 Power Fruit Evolution — **$50**/player · $123K/month · 2.5K players · Simulation
+- [🐜] Ant Evolution — **$49**/player · $255K/month · 5.2K players · Survival
 - 🎄Rarest Answer Party! 🦐 — **$49**/player · $53K/month · 1.1K players · Party & Casual
-- +1 Power Fruit Evolution — **$49**/player · $125K/month · 2.6K players · Simulation
-- Steal A Balut — **$49**/player · $199K/month · 4.1K players · Simulation
 
 **Best monetisers per daily player** (vs Roblox's own benchmarks):
-- [PLUS DAYS] Tap Simulator REBO — **$2.2K** per 1K daily players/month · top 1% · Simulation · Merge / clicker
-- [🎄] Sell Fries! [Anomaly] 🍟 — **$2.1K** per 1K daily players/month · top 1% · Survival · Tycoon / sell stuff
-- Clone Baby Care (Anomaly) — **$2.1K** per 1K daily players/month · top 1% · Survival · Care / baby / pets
+- [🎄] Sell Fries! [Anomaly] 🍟 — **$2.2K** per 1K daily players/month · top 1% · Survival · Tycoon / sell stuff
+- Tap Simulator REBORN — **$2.2K** per 1K daily players/month · top 1% · Simulation · Merge / clicker
+- Clone Baby Care (Anomaly) — **$2.2K** per 1K daily players/month · top 1% · Survival · Care / baby / pets
 - Sweep The Moon 🌕 — **$2.0K** per 1K daily players/month · top 2% · Simulation · Other
-- [☁️UPD] Fish It! 🐟 — **$1.8K** per 1K daily players/month · top 2% · Simulation · Fishing / farming
+- [☁️UPD] Fish It! 🐟 — **$1.9K** per 1K daily players/month · top 2% · Simulation · Fishing / farming
 - [👑⚔️] Steal A Pet And Ride It! — **$1.5K** per 1K daily players/month · top 3% · Simulation · Care / baby / pets
 - [❄️] Steal an Anime Pack — **$1.4K** per 1K daily players/month · top 3% · Simulation · Steal / brainrot
-- Wake Up An Animal — **$1.4K** per 1K daily players/month · top 4% · Simulation · Other
-- 🎁 [FREE GIFT] Pet Simulator 99 — **$1.3K** per 1K daily players/month · top 4% · Simulation · Care / baby / pets
+- Wake Up An Animal — **$1.3K** per 1K daily players/month · top 4% · Simulation · Other
 - [❄️] What If Disasters — **$1.3K** per 1K daily players/month · top 4% · Survival · Disasters / survival
+- [ALPHA] Practical Basketball — **$1.2K** per 1K daily players/month · top 4% · Sports & Racing · Sports
+- 100 Days at Sea  — **$1.1K** per 1K daily players/month · top 5% · Survival · Other
 - [🩹HEALTH] Ragdoll Research — **$1.1K** per 1K daily players/month · top 5% · Simulation · Other
 - [🐉UPD 11 PART 1🎃] King Legacy — **$1.1K** per 1K daily players/month · top 6% · RPG · Other
-- Break and Steal an Egg — **$1.0K** per 1K daily players/month · top 6% · Simulation · Steal / brainrot
-- [☀️UPD 11.5🌙] Anime Crusaders  — **$1.0K** per 1K daily players/month · top 6% · Strategy · Anime / fighting style
-- 100 Days at Sea  — **$1.0K** per 1K daily players/month · top 6% · Survival · Other
+- Break and Steal an Egg — **$998** per 1K daily players/month · top 6% · Simulation · Steal / brainrot
+- Roll for Cars [🏎️] — **$982** per 1K daily players/month · top 7% · Simulation · Vehicles / riding
 
 **Top earners under 5K players** (realistic for a small studio):
-- [🎉UPD] Anime Dice — **$230K/month** · 4.6K players · Simulation · Anime / fighting style
-- Bike For Egg! — **$201K/month** · 4.7K players · Simulation · Vehicles / riding
-- Steal A Balut — **$199K/month** · 4.1K players · Simulation · Steal / brainrot
-- [⚔️ UPD] Ragdoll Playground — **$173K/month** · 4.5K players · Simulation · Other
-- DONT SWIM 🚫🏊 — **$168K/month** · 4.3K players · Obby & Platformer · Other
-- Build a Car to Go Far — **$161K/month** · 4.6K players · Simulation · Vehicles / riding
-- Pumpkin Playground — **$158K/month** · 4.1K players · Simulation · Other
-- [⚔️] Kit PVP FFA  — **$157K/month** · 4.6K players · Action · Other
-- [NIGHT] Fake an Egg — **$155K/month** · 3.9K players · Simulation · RNG / gacha / luck
-- [CHAPTER 3] Flat the Mountain — **$150K/month** · 2.9K players · Simulation · Other
+- [🎉UPD] Anime Dice — **$223K/month** · 4.3K players · Simulation · Anime / fighting style
+- Steal A Balut — **$196K/month** · 3.9K players · Simulation · Steal / brainrot
+- Bike For Egg! — **$196K/month** · 4.5K players · Simulation · Vehicles / riding
+- Climb For Animals Eggs🥚 — **$181K/month** · 5.0K players · Simulation · Obby / parkour
+- DONT SWIM 🚫🏊 — **$168K/month** · 4.4K players · Obby & Platformer · Other
+- [⚔️ UPD] Ragdoll Playground — **$166K/month** · 4.6K players · Simulation · Other
+- Build a Car to Go Far — **$159K/month** · 4.5K players · Simulation · Vehicles / riding
+- Pumpkin Playground — **$157K/month** · 4.2K players · Simulation · Other
+- [⚔️] Kit PVP FFA  — **$155K/month** · 4.4K players · Action · Other
+- [NIGHT] Fake an Egg — **$150K/month** · 3.8K players · Simulation · RNG / gacha / luck
+- [CHAPTER 3] Flat the Mountain — **$147K/month** · 2.8K players · Simulation · Other
 - [🎄🎁UPDATE] Wax ASMR Tower — **$143K/month** · 4.3K players · Obby & Platformer · Other
-- [🎄XMAS] Harpoon a Fish — **$142K/month** · 2.9K players · Simulation · Fishing / farming
-- MAHANAKHON RACING — **$142K/month** · 3.1K players · Simulation · Vehicles / riding
-- [🐔UPD] Run A Farm! — **$140K/month** · 2.4K players · Simulation · Fishing / farming
-- [UPD] Superpower Ragdoll Physi — **$139K/month** · 3.6K players · Simulation · Other
+- [🎄XMAS] Harpoon a Fish — **$140K/month** · 2.7K players · Simulation · Fishing / farming
+- Ragdoll Sandbox — **$140K/month** · 2.6K players · Simulation · Other
+- MAHANAKHON RACING — **$139K/month** · 3.1K players · Simulation · Vehicles / riding
 
 **What real Roblox numbers look like** (Creator Hub benchmarks, checked on a top game's real dashboard):
 - Per 1K daily players: typical game **$184/month**, top-10% monetiser **$1,388/month** (daily players × payer conversion 0.9–2.4% × R$181–507 per payer)
@@ -89,7 +89,7 @@ Estimated from RoWatcher's revenue model over the last 7 days; games with 400+ c
 - Weekends earn 2–3× a weekday; update days with a new limited bundle spike hardest
 
 **Checked against real dashboards** (1 in data/ground_truth.csv):
-- Fisch — real $778 vs estimated $635 per 1K daily players/month (-18%, real figures from 2025-02-19)
+- Fisch — real $778 vs estimated $669 per 1K daily players/month (-14%, real figures from 2025-02-19)
 
 ## All groups
 
@@ -97,173 +97,174 @@ Estimated from RoWatcher's revenue model over the last 7 days; games with 400+ c
 
 | Group | Games | Typical $/month | Top-quartile $/month | $ per player/month | Total $/month | Top games |
 |---|---|---|---|---|---|---|
-| Simulation | 881 | $21K | $54K | $14 | $55.4M | Steal An Egg, Throw Food For Animals, Break and Steal an Egg |
-| Puzzle | 29 | $14K | $26K | $13 | $598K | [MUSEUM] Clean Everythin, IQ Test 🧠, Puzzle Game [350+] |
-| RPG | 73 | $18K | $38K | $12 | $6.6M | Blox Fruits, [🐉UPD 11 PART 1🎃] King L, Attack on Titan Revoluti |
-| Party & Casual | 117 | $18K | $36K | $12 | $3.9M | Draw Your Cart!, [❄️] Squid Game X, Timebomb Duels [Alpha] |
-| Survival | 294 | $16K | $42K | $11 | $17.1M | Murder Mystery 2, 99 Nights in the Forest , 🔪 Violence District |
-| Obby & Platformer | 168 | $12K | $27K | $11 | $4.6M | DONT SPLASH, Tower of Hell, 🚨BARRY'S PRISON RUN! (OB |
-| Action | 214 | $16K | $50K | $11 | $9.5M | Jujutsu Shenanigans, [❄️PLUS DAYS] Murderers , The Strongest Battlegrou |
-| Roleplay & Avatar Sim | 147 | $17K | $49K | $10 | $10.5M | Brookhaven 🏡RP, [DAY 7 🎁] Adopt Me!, Dress To Impress ⭐ |
-| Sports & Racing | 80 | $15K | $50K | $9.82 | $4.3M | [UPD] Volleyball Legends, [ALPHA] Practical Basket, [WINTER!] Illegal Soccer |
-| Social | 39 | $8.9K | $18K | $9.33 | $707K | [🎄] Neighbors 🔊, [🎄] Neighbors 🔊 [18+], 🕺 Catalog Emote Tester |
-| Strategy | 66 | $13K | $33K | $9.06 | $3.9M | [🩷UPD 21.5⛩️] Anime Adve, [☀️UPD 11.5🌙] Anime Crus, [🏆UPD+💰X2] Cameraman Tow |
-| Shooter | 96 | $11K | $35K | $8.63 | $4.8M | RIVALS, [🛡️CLANS] Voxel Wars, [❄️PLUS DAYS] Hypershot |
-| Adventure | 60 | $11K | $33K | $7.88 | $1.9M | Dead Rails , Horror Stories [The Hob], PINKIE PROMISE [CH 2] |
-| Entertainment | 18 | $7.3K | $39K | $7.66 | $810K | The Great Build, 🎥My Movie, [🎄] Dig Deep ⛏️ [UNLIMIT |
-| Shopping | 11 | $2.7K | $25K | $1.64 | $1.2M | Catalog Avatar Creator, 🛍️ My Avatar!, Avatar Simulator |
+| Simulation | 928 | $20K | $53K | $13 | $56.8M | Steal An Egg, Throw Food For Animals, 🎁 [FREE GIFT] Pet Simula |
+| Puzzle | 32 | $12K | $26K | $13 | $616K | [MUSEUM] Clean Everythin, IQ Test 🧠, Puzzle Game [350+] |
+| RPG | 75 | $18K | $38K | $12 | $6.7M | Blox Fruits, [🐉UPD 11 PART 1🎃] King L, Attack on Titan Revoluti |
+| Party & Casual | 120 | $17K | $36K | $11 | $3.9M | Draw Your Cart!, [❄️] Squid Game X, Timebomb Duels [Alpha] |
+| Survival | 304 | $15K | $41K | $11 | $17.2M | Murder Mystery 2, 99 Nights in the Forest , 🔪 Violence District |
+| Obby & Platformer | 175 | $11K | $28K | $11 | $4.7M | DONT SPLASH, Tower of Hell, 🚨BARRY'S PRISON RUN! (OB |
+| Action | 232 | $15K | $50K | $10 | $9.9M | Jujutsu Shenanigans, [❄️PLUS DAYS] Murderers , The Strongest Battlegrou |
+| Roleplay & Avatar Sim | 155 | $17K | $45K | $9.92 | $10.7M | Brookhaven 🏡RP, [DAY 8 🎁] Adopt Me!, Dress To Impress ⭐ |
+| Entertainment | 19 | $7.5K | $39K | $9.68 | $822K | The Great Build, 🎥My Movie, Clip It 😂🎬👗 |
+| Sports & Racing | 84 | $15K | $49K | $9.65 | $4.3M | [UPD] Volleyball Legends, [ALPHA] Practical Basket, [WINTER!] Illegal Soccer |
+| Social | 39 | $8.9K | $18K | $9.44 | $710K | [🎄] Neighbors 🔊, [🎄] Neighbors 🔊 [18+], 🕺 Catalog Emote Tester |
+| Shooter | 97 | $11K | $36K | $9.09 | $4.9M | RIVALS, Voxel Wars, [❄️PLUS DAYS] Hypershot |
+| Strategy | 69 | $13K | $29K | $8.53 | $4.0M | [🩷UPD 21.5⛩️] Anime Adve, [☀️UPD 11.5🌙] Anime Crus, [🏆UPD+💰X2] Cameraman Tow |
+| Adventure | 62 | $11K | $33K | $8.00 | $2.2M | Dead Rails , Road to Area 51, Horror Stories [The Hob] |
+| Shopping | 11 | $2.7K | $25K | $1.67 | $1.2M | Catalog Avatar Creator, 🛍️ My Avatar!, Avatar Simulator |
 
 ### Sub-genre
 
 | Group | Games | Typical $/month | Top-quartile $/month | $ per player/month | Total $/month | Top games |
 |---|---|---|---|---|---|---|
-| Word | 6 | $18K | $35K | $16 | $119K | Finish The Word! [ SUMME, 🎃BASTA/STOP NEW!💡, Игра в Слова [🇷🇺] |
-| Tycoon | 291 | $24K | $60K | $15 | $26.4M | Steal An Egg, Throw Food For Animals, Break and Steal an Egg |
-| Dress Up | 20 | $26K | $99K | $15 | $1.6M | Dress To Impress ⭐, 🎀 Catalog Avatar Runway, Evermore High 🦢 |
-| Physics Sim | 77 | $27K | $60K | $14 | $4.3M | Fling Things and People, [🌎] Crash Engine, Realistic Ragdoll Traps |
-| Incremental Simulator | 264 | $21K | $54K | $14 | $14.5M | 🎁 [FREE GIFT] Pet Simula, Bee Swarm Simulator, [☁️UPD] Fish It! 🐟 |
-| Action RPG | 54 | $18K | $47K | $13 | $6.1M | Blox Fruits, [🐉UPD 11 PART 1🎃] King L, Attack on Titan Revoluti |
-| Escape | 78 | $17K | $56K | $13 | $4.3M | 🌻 Dandy's World [1.0], [SURVIVAL] NIGHT WITH OP, [🧱 PLASTER] Fatal Baboon |
-| Classic Obby | 12 | $15K | $27K | $12 | $312K | Troll Grab Tower [FREE E, Spiral Difficulty Chart , Escape The Carnival of T |
-| Childhood Game | 18 | $20K | $47K | $12 | $704K | [🎄] Hide & Block⛏️, [🎄] Fake a Player , Paint and Hide! 🎨 |
-| Animal Sim | 18 | $19K | $58K | $11 | $1.1M | 🦖 Creatures of Sonaria ✨, [KANGAROO🦘] FERAL 🐺 Anim, Warrior Cats: Ultimate E |
-| Coloring & Drawing | 17 | $21K | $35K | $11 | $611K | Draw Your Cart!, Hyper Draw! 🎨, Hide In Drawings 🎨 |
-| Vehicle Sim | 126 | $19K | $47K | $11 | $4.9M | Can You Pass A Driving T, BloxNG [CRASH PHYSICS] 💥, Driving Empire [🔎STAMP H |
-| Minigame | 30 | $16K | $29K | $11 | $823K | [❄️] Squid Game X, [TEAM] Tumble Dash, Don't Press The Button 7 |
-| Open World Action | 45 | $12K | $29K | $11 | $1.4M | BlockSpin 🔪 , Wanted, Kalye [BETA] |
-| Deathmatch Shooter | 61 | $12K | $43K | $11 | $4.0M | RIVALS, [🛡️CLANS] Voxel Wars, [❄️PLUS DAYS] Hypershot |
-| Battlegrounds & Fighting | 143 | $18K | $60K | $11 | $7.3M | Jujutsu Shenanigans, [❄️PLUS DAYS] Murderers , The Strongest Battlegrou |
-| Morph Roleplay | 24 | $14K | $30K | $11 | $618K | Gacha Online ❄️ RP, Toilet World Roleplay 2, [UPD] SCP MORPH |
-| Tower Obby | 73 | $10K | $21K | $10 | $1.8M | Tower of Hell, [🎄🎁UPDATE] Wax ASMR Towe, Climb Keyboard Dumpling  |
-| Runner | 8 | $17K | $27K | $10 | $657K | DONT SPLASH, Geometry Dash 2.2, Dash World (Geometry Das |
-| Sports | 69 | $22K | $54K | $10 | $4.2M | [UPD] Volleyball Legends, [ALPHA] Practical Basket, [WINTER!] Illegal Soccer |
-| Sandbox | 49 | $14K | $42K | $10 | $1.6M | Sandworm Playground, Build A Boat For Treasur, Ragdoll Sandbox |
-| Story | 21 | $11K | $20K | $9.27 | $623K | Horror Stories [The Hob], PINKIE PROMISE [CH 2], [CH2] Prison Bus [ANOMAL |
-| Tower Defense | 37 | $13K | $45K | $9.24 | $3.3M | [🩷UPD 21.5⛩️] Anime Adve, [☀️UPD 11.5🌙] Anime Crus, [🏆UPD+💰X2] Cameraman Tow |
-| Life | 70 | $19K | $35K | $9.15 | $5.3M | Brookhaven 🏡RP, LifeTogether 🏠 RP, Berry Avenue 🏠 RP |
-| 1 vs All | 66 | $10K | $31K | $8.93 | $4.5M | Murder Mystery 2, 🔪 Violence District, Forsaken |
-| Exploration | 19 | $11K | $54K | $8.90 | $738K | Dead Rails , Drill to Earth’s Core 🌎, A desrt [SANDBOX] |
-| Idle | 7 | $12K | $40K | $8.81 | $203K | Get Your First Car! 🚗, Don’t Miss Your Flight! , Sleep For UGC |
-| PvE Shooter | 20 | $12K | $24K | $8.56 | $429K | [UPDATE] Guts & Blackpow, 💥 HITBLOX, Notoriety: A PAYDAY® Exp |
-| Music & Audio | 8 | $7.8K | $26K | $6.99 | $95K | [🎃HALLOWEEN] Sing It! Ka, [MIAMI] KATSEYE: WILDWOR, Literally SPRUNKI 🎶 |
-| Scavenger Hunt | 11 | $6.7K | $17K | $6.90 | $159K | [Update]🔍CSAT Proctor: F, ✨Collect The Body, Clean The Library 📖  |
-| Racing | 8 | $7.4K | $11K | $6.87 | $60K | Rally Panic! [1-2 PLAYER, [🔥] Motocross Stunt Cham, [GOLD] MotoLegends |
-| Turn-based RPG | 12 | $12K | $38K | $5.99 | $346K | [UPD3] Anime Pixel Legen, [🌙] ANIMEMON, (🍬Uhnne Fair🎃) Loomian L |
-| Board & Card Games | 11 | $6.7K | $36K | $4.54 | $170K | [🎄CHRISTMAS] Monopoly, Game Of Life, RoChess! |
-| Avatar Shopping | 11 | $2.7K | $25K | $1.64 | $1.2M | Catalog Avatar Creator, 🛍️ My Avatar!, Avatar Simulator |
-| Music & Rhythm | 7 | $1.5K | $23K | $1.36 | $148K | [WINTER UPDATE ❄️] Symph, Funky Friday, Funky Duels! [FNF] |
+| Escape Room | 6 | $13K | $26K | $17 | $103K | ESCAPE CLUB / Escape Roo, MONOCHROME👁️, [UPD]🙈🙊🙉 BOMBANANA! |
+| Tycoon | 301 | $25K | $59K | $15 | $26.7M | Steal An Egg, Throw Food For Animals, Break and Steal an Egg |
+| Dress Up | 20 | $26K | $98K | $15 | $1.6M | Dress To Impress ⭐, 🎀 Catalog Avatar Runway, Evermore High 🦢 |
+| Word | 7 | $12K | $35K | $14 | $123K | Finish The Word! [ SUMME, 🎃BASTA/STOP NEW!💡, Игра в Слова [🇷🇺] |
+| Incremental Simulator | 274 | $20K | $52K | $14 | $14.7M | 🎁 [FREE GIFT] Pet Simula, Bee Swarm Simulator, [☁️UPD] Fish It! 🐟 |
+| Action RPG | 56 | $18K | $47K | $13 | $6.1M | Blox Fruits, [🐉UPD 11 PART 1🎃] King L, Attack on Titan Revoluti |
+| Physics Sim | 86 | $24K | $58K | $12 | $4.5M | Fling Things and People, Realistic Ragdoll Traps, [🌎] Crash Engine |
+| Escape | 82 | $17K | $53K | $12 | $4.3M | 🌻 Dandy's World [1.0], [SURVIVAL] NIGHT WITH OP, [🧱 PLASTER] Fatal Baboon |
+| Childhood Game | 18 | $20K | $47K | $12 | $710K | [🎄] Hide & Block⛏️, [🎄] Fake a Player , Paint and Hide! 🎨 |
+| Animal Sim | 19 | $17K | $58K | $11 | $1.1M | 🦖 Creatures of Sonaria ✨, [SALAMANDER🦎] FERAL 🐺 An, [ROOMS] Raise an Ant Col |
+| Vehicle Sim | 132 | $18K | $47K | $11 | $5.0M | Can You Pass A Driving T, BloxNG [CRASH PHYSICS] 💥, Driving Empire [🔎STAMP H |
+| Minigame | 31 | $16K | $28K | $11 | $830K | [❄️] Squid Game X, [TEAM] Tumble Dash, Don't Press The Button 7 |
+| Coloring & Drawing | 17 | $21K | $35K | $11 | $613K | Draw Your Cart!, Hyper Draw! 🎨, Draw Me! 🎨 |
+| Open World Action | 47 | $12K | $29K | $11 | $1.4M | BlockSpin 🔪 , Wanted, Kalye [BETA] |
+| Tower Obby | 75 | $10K | $24K | $11 | $1.9M | Tower of Hell, [🎄🎁UPDATE] Wax ASMR Towe, Climb Keyboard Dumpling  |
+| Deathmatch Shooter | 62 | $12K | $55K | $11 | $4.1M | RIVALS, Voxel Wars, [❄️PLUS DAYS] Hypershot |
+| Classic Obby | 14 | $13K | $21K | $11 | $318K | Troll Grab Tower [FREE E, Spiral Difficulty Chart , Escape The Carnival of T |
+| Morph Roleplay | 26 | $12K | $27K | $11 | $633K | Gacha Online ❄️ RP, Toilet World Roleplay 2, [UPD] SCP MORPH |
+| Battlegrounds & Fighting | 157 | $17K | $58K | $11 | $7.7M | Jujutsu Shenanigans, [❄️PLUS DAYS] Murderers , The Strongest Battlegrou |
+| Sports | 73 | $22K | $50K | $10 | $4.2M | [UPD] Volleyball Legends, [ALPHA] Practical Basket, [WINTER!] Illegal Soccer |
+| Runner | 9 | $16K | $19K | $9.80 | $647K | DONT SPLASH, Geometry Dash 2.2, Dash World (Geometry Das |
+| Sandbox | 53 | $12K | $38K | $9.75 | $1.6M | Sandworm Playground, Build A Boat For Treasur, Ragdoll Sandbox |
+| Story | 21 | $11K | $20K | $9.53 | $646K | Horror Stories [The Hob], PINKIE PROMISE [CH 2], [CH2] Prison Bus [ANOMAL |
+| Exploration | 19 | $11K | $54K | $9.36 | $739K | Dead Rails , Drill to Earth’s Core 🌎, A desrt [SANDBOX] |
+| Life | 73 | $16K | $34K | $9.08 | $5.4M | Brookhaven 🏡RP, LifeTogether 🏠 RP, Berry Avenue 🏠 RP |
+| Tower Defense | 39 | $10.0K | $44K | $8.95 | $3.3M | [🩷UPD 21.5⛩️] Anime Adve, [☀️UPD 11.5🌙] Anime Crus, [🏆UPD+💰X2] Cameraman Tow |
+| PvE Shooter | 20 | $12K | $24K | $8.82 | $433K | [UPDATE] Guts & Blackpow, 💥 HITBLOX, Notoriety: A PAYDAY® Exp |
+| 1 vs All | 69 | $9.4K | $31K | $8.63 | $4.4M | Murder Mystery 2, 🔪 Violence District, Forsaken |
+| Idle | 8 | $12K | $40K | $8.17 | $205K | Get Your First Car! 🚗, Don’t Miss Your Flight! , Burn Every Pixel 🔥 |
+| Music & Audio | 8 | $7.8K | $26K | $7.03 | $95K | [🎃HALLOWEEN] Sing It! Ka, [MIAMI] KATSEYE: WILDWOR, Literally SPRUNKI 🎶 |
+| Racing | 8 | $7.5K | $11K | $7.03 | $60K | Rally Panic! [1-2 PLAYER, [🔥] Motocross Stunt Cham, [GOLD] MotoLegends |
+| Turn-based RPG | 12 | $13K | $38K | $5.64 | $409K | [UPD3] Anime Pixel Legen, [🌙] ANIMEMON, (🍬Uhnne Fair🎃) Loomian L |
+| Scavenger Hunt | 12 | $5.8K | $17K | $5.55 | $162K | [Update]🔍CSAT Proctor: F, ✨Collect The Body, Clean The Library 📖  |
+| Board & Card Games | 11 | $6.7K | $36K | $4.65 | $170K | [🎄CHRISTMAS] Monopoly, RoChess!, Game Of Life |
+| Avatar Shopping | 11 | $2.7K | $25K | $1.67 | $1.2M | Catalog Avatar Creator, 🛍️ My Avatar!, Avatar Simulator |
+| Music & Rhythm | 7 | $1.5K | $24K | $1.32 | $149K | [NUTCRACKER🎄] Symphony O, Funky Friday, Funky Duels! [FNF] |
 
 ### Mechanic
 
 | Group | Games | Typical $/month | Top-quartile $/month | $ per player/month | Total $/month | Top games |
 |---|---|---|---|---|---|---|
-| Disasters / survival | 43 | $23K | $58K | $15 | $2.2M | 🦖 Creatures of Sonaria ✨, 🎄 Survive Your Ideas, [KANGAROO🦘] FERAL 🐺 Anim |
-| Fishing / farming | 39 | $18K | $93K | $15 | $2.6M | [☁️UPD] Fish It! 🐟, [🐟] Net a Fish!, [W2] Fish for Secret Ani |
-| Jobs / work sim | 18 | $18K | $80K | $15 | $1.0M | Clean The Ballpit! , Clean The Bugs 🐜, [MUSEUM] Clean Everythin |
-| Fashion / makeup | 11 | $30K | $76K | $15 | $961K | Dress To Impress ⭐, [🦃] Facecard: Makeup Sho, Slay or Nay 💅 AI Fashion |
+| Disasters / survival | 45 | $23K | $58K | $15 | $2.4M | 🦖 Creatures of Sonaria ✨, 🎄 Survive Your Ideas, [SALAMANDER🦎] FERAL 🐺 An |
+| Fishing / farming | 40 | $17K | $93K | $15 | $2.6M | [☁️UPD] Fish It! 🐟, [🐟] Net a Fish!, [W2] Fish for Secret Ani |
+| Steal / brainrot | 50 | $27K | $76K | $15 | $12.2M | Steal An Egg, Break and Steal an Egg, Steal a Brainrot |
+| Jobs / work sim | 18 | $18K | $80K | $14 | $1.0M | Clean The Ballpit! , Clean The Bugs 🐜, [MUSEUM] Clean Everythin |
+| Fashion / makeup | 11 | $30K | $81K | $14 | $962K | Dress To Impress ⭐, [🦃] Facecard: Makeup Sho, Slay or Nay 💅 AI Fashion |
+| Tycoon / sell stuff | 79 | $27K | $53K | $14 | $2.9M | [🎄] Sell Fries! [Anomaly, LINE UP! Metro Tycoon, My Cookie Factory 🍪 |
 | Anomaly / night shift | 10 | $16K | $64K | $14 | $1.4M | 99 Nights in the Forest , [🚇] Find The Anomaly, Scary Shawarma Kiosk: th |
-| Tycoon / sell stuff | 77 | $27K | $53K | $14 | $2.9M | [🎄] Sell Fries! [Anomaly, LINE UP! Metro Tycoon, My Cookie Factory 🍪 |
-| Steal / brainrot | 50 | $28K | $77K | $14 | $12.3M | Steal An Egg, Break and Steal an Egg, Steal a Brainrot |
-| Merge / clicker | 17 | $20K | $32K | $14 | $1.2M | [PLUS DAYS] Tap Simulato, [QOL🎉] Depth Incremental, [FPS] One Tap |
-| RNG / gacha / luck | 46 | $17K | $66K | $13 | $2.7M | Sol's RNG x Ado, Throw An Egg Into Space, Gacha Online ❄️ RP |
-| Anime / fighting style | 52 | $24K | $67K | $12 | $7.3M | Blox Fruits, [🩷UPD 21.5⛩️] Anime Adve, [☀️UPD 11.5🌙] Anime Crus |
-| Vehicles / riding | 77 | $17K | $42K | $12 | $3.0M | Can You Pass A Driving T, Bike For Egg!, Driving Empire [🔎STAMP H |
-| Battles / army | 92 | $19K | $57K | $12 | $3.7M | [🛡️CLANS] Voxel Wars, [❄️] Deagle Arena, 🔥BATTLES🔥Stop The Tsunam |
-| Other | 1459 | $16K | $40K | $11 | $67.5M | Throw Food For Animals, Murder Mystery 2, RIVALS |
-| Find / search | 10 | $9.9K | $19K | $11 | $133K | [🎅] Find The Country 🌍, Find or Die! 🔎, [❄] Search For The Needl |
-| Obby / parkour | 40 | $15K | $60K | $11 | $1.3M | Climb For Animals Eggs🥚, Climb Keyboard Dumpling , [🌌] Jump for Cases🎲 |
-| Sports | 47 | $22K | $54K | $9.72 | $3.2M | [UPD] Volleyball Legends, [ALPHA] Practical Basket, [WINTER!] Illegal Soccer |
-| Care / baby / pets | 27 | $14K | $66K | $9.53 | $3.4M | [DAY 7 🎁] Adopt Me!, 🎁 [FREE GIFT] Pet Simula, [👑⚔️] Steal A Pet And Ri |
-| Roleplay / life | 102 | $16K | $33K | $9.37 | $5.4M | Brookhaven 🏡RP, LifeTogether 🏠 RP, Berry Avenue 🏠 RP |
-| Horror | 33 | $13K | $47K | $9.28 | $1.6M | One Block Horrors But Gu, Horror Stories [The Hob], [SCP-096] MM2 of The Mon |
-| Tower defense | 29 | $10K | $23K | $9.18 | $1.5M | [🏆UPD+💰X2] Cameraman Tow, [🎄XMAS] Toilet Tower Def, Tower Defense Simulator |
-| Eat / grow big | 21 | $7.8K | $24K | $8.09 | $862K | [🎄] Grow a Garden 🌶️, Grow Wings!, [🎄UPD] Chop a Tree and G |
+| Merge / clicker | 18 | $18K | $32K | $14 | $1.2M | Tap Simulator REBORN, [QOL🎉] Depth Incremental, [FPS] One Tap |
+| RNG / gacha / luck | 48 | $17K | $65K | $13 | $2.7M | Sol's RNG x Ado, Throw An Egg Into Space, Gacha Online ❄️ RP |
+| Anime / fighting style | 54 | $22K | $65K | $13 | $7.4M | Blox Fruits, [🩷UPD 21.5⛩️] Anime Adve, [☀️UPD 11.5🌙] Anime Crus |
+| Vehicles / riding | 82 | $16K | $43K | $11 | $3.2M | Can You Pass A Driving T, Driving Empire [🔎STAMP H, Bike For Egg! |
+| Obby / parkour | 41 | $14K | $28K | $11 | $1.3M | Climb For Animals Eggs🥚, Climb Keyboard Dumpling , [🌌] Jump for Cases🎲 |
+| Battles / army | 98 | $17K | $54K | $11 | $3.9M | Voxel Wars, [❄️] Deagle Arena, 🔥BATTLES🔥Stop The Tsunam |
+| Other | 1526 | $16K | $40K | $11 | $69.0M | Throw Food For Animals, Murder Mystery 2, RIVALS |
+| Find / search | 11 | $10K | $22K | $10 | $171K | Find A Secret Room, [🎅] Find The Country 🌍, Find or Die! 🔎 |
+| Care / baby / pets | 27 | $13K | $64K | $9.53 | $3.5M | [DAY 8 🎁] Adopt Me!, 🎁 [FREE GIFT] Pet Simula, [👑⚔️] Steal A Pet And Ri |
+| Horror | 35 | $14K | $46K | $9.47 | $1.6M | One Block Horrors But Gu, Horror Stories [The Hob], [SCP-096] MM2 of The Mon |
+| Sports | 51 | $22K | $50K | $9.35 | $3.3M | [UPD] Volleyball Legends, [ALPHA] Practical Basket, [WINTER!] Illegal Soccer |
+| Roleplay / life | 113 | $13K | $33K | $9.16 | $5.5M | Brookhaven 🏡RP, LifeTogether 🏠 RP, Berry Avenue 🏠 RP |
+| Tower defense | 31 | $9.4K | $24K | $8.95 | $1.5M | [🏆UPD+💰X2] Cameraman Tow, [🎄XMAS] Toilet Tower Def, Tower Defense Simulator |
+| Eat / grow big | 21 | $8.6K | $24K | $8.40 | $901K | [🎄] Grow a Garden 🌶️, Grow Wings!, [🎄UPD] Chop a Tree and G |
 
 ### Size
 
 | Group | Games | Typical $/month | Top-quartile $/month | $ per player/month | Total $/month | Top games |
 |---|---|---|---|---|---|---|
-| 5K–20K | 245 | $127K | $201K | $15 | $35.5M | Break and Steal an Egg, DONT SPLASH, [🏆UPD+💰X2] Cameraman Tow |
-| 20K–100K | 50 | $405K | $578K | $12 | $23.5M | Throw Food For Animals, Catalog Avatar Creator, [🩷UPD 21.5⛩️] Anime Adve |
-| 1K–5K | 1239 | $21K | $41K | $12 | $38.6M | [🐟] Net a Fish!, [🩹HEALTH] Ragdoll Resear, [🎉UPD] Anime Dice |
-| 400–1K | 757 | $7.3K | $13K | $9.75 | $8.6M | The Great Build, [🎄] +1 Anime Eyes, Realistic Ragdoll Engine |
-| 100K+ | 9 | $1.5M | $1.9M | $6.17 | $20.1M | Steal An Egg, Blox Fruits, Brookhaven 🏡RP |
+| 5K–20K | 252 | $126K | $200K | $15 | $36.2M | Break and Steal an Egg, DONT SPLASH, [🏆UPD+💰X2] Cameraman Tow |
+| 20K–100K | 52 | $402K | $578K | $12 | $24.3M | Throw Food For Animals, Catalog Avatar Creator, [🩷UPD 21.5⛩️] Anime Adve |
+| 1K–5K | 1277 | $20K | $40K | $11 | $39.3M | [🐟] Net a Fish!, [🩹HEALTH] Ragdoll Resear, [🎉UPD] Anime Dice |
+| 400–1K | 819 | $7.0K | $12K | $9.53 | $9.0M | The Great Build, Cut a Rock, [🎄] +1 Anime Eyes |
+| 100K+ | 9 | $1.6M | $1.9M | $6.31 | $20.2M | Steal An Egg, Blox Fruits, Brookhaven 🏡RP |
 
 ### Age
 
 | Group | Games | Typical $/month | Top-quartile $/month | $ per player/month | Total $/month | Top games |
 |---|---|---|---|---|---|---|
-| 1–3 months | 786 | $24K | $61K | $15 | $42.0M | Throw Food For Animals, DONT SPLASH, 100 Miles Down the River |
-| 3–12 months | 498 | $15K | $36K | $13 | $25.7M | Steal An Egg, Break and Steal an Egg, [PLUS DAYS] Tap Simulato |
-| 1–3 years | 402 | $12K | $31K | $11 | $20.4M | RIVALS, 99 Nights in the Forest , Fisch ❄️ [NORTHSTAR CRAS |
-| 3+ years | 403 | $15K | $39K | $10 | $29.1M | Blox Fruits, Brookhaven 🏡RP, Murder Mystery 2 |
-| under 1 month | 211 | $12K | $35K | $6.21 | $9.0M | Snipe For Animals, One Block Horrors But Gu, untitled monkey game |
+| 1–3 months | 835 | $24K | $59K | $14 | $43.7M | Throw Food For Animals, DONT SPLASH, [🎄] 100 Miles Down the R |
+| 3–12 months | 520 | $14K | $35K | $13 | $25.9M | Steal An Egg, Break and Steal an Egg, Tap Simulator REBORN |
+| 1–3 years | 411 | $12K | $30K | $11 | $20.5M | RIVALS, 99 Nights in the Forest , Fisch ❄️ [NORTHSTAR CRAS |
+| 3+ years | 414 | $15K | $36K | $9.93 | $29.2M | Blox Fruits, Brookhaven 🏡RP, Murder Mystery 2 |
+| under 1 month | 229 | $9.7K | $32K | $6.23 | $9.7M | Snipe For Animals, One Block Horrors But Gu, untitled monkey game |
 
 ## Top 50 earners
 
 | Game | Genre | Players | $/month | $ per player |
 |---|---|---|---|---|
-| Steal An Egg | Simulation | 639.4K | $8.0M | $13 |
-| Blox Fruits | RPG | 365.2K | $2.8M | $7.66 |
-| Throw Food For Animals | Simulation | 87.5K | $2.2M | $26 |
-| Brookhaven 🏡RP | Roleplay & Avatar Sim | 323.9K | $1.9M | $5.81 |
-| Murder Mystery 2 | Survival | 120.7K | $1.8M | $15 |
-| [DAY 7 🎁] Adopt Me! | Roleplay & Avatar Sim | 858.9K | $1.5M | $1.76 |
-| RIVALS | Shooter | 126.6K | $1.4M | $11 |
-| Break and Steal an Egg | Simulation | 16.5K | $1.0M | $61 |
-| 99 Nights in the Forest 🔦 | Survival | 163.0K | $995K | $6.10 |
-| 🎁 [FREE GIFT] Pet Simulator 99! 🎉 | Simulation | 158.1K | $976K | $6.17 |
-| Catalog Avatar Creator | Shopping | 52.6K | $857K | $16 |
-| [🩷UPD 21.5⛩️] Anime Adventures | Strategy | 56.8K | $821K | $14 |
-| Fisch ❄️ [NORTHSTAR CRASH] | Simulation | 76.9K | $758K | $9.85 |
-| [☀️UPD 11.5🌙] Anime Crusaders X | Strategy | 86.9K | $729K | $8.39 |
-| Snipe For Animals | Simulation | 156.6K | $709K | $4.53 |
-| Bee Swarm Simulator | Simulation | 53.0K | $682K | $13 |
-| [☁️UPD] Fish It! 🐟 | Simulation | 71.6K | $681K | $9.51 |
-| Jujutsu Shenanigans | Action | 83.6K | $657K | $7.86 |
-| Steal a Brainrot | Simulation | 69.8K | $654K | $9.37 |
-| [UPD] Volleyball Legends | Sports & Racing | 39.1K | $603K | $15 |
-| 🔪 Violence District | Survival | 34.3K | $584K | $17 |
-| Dress To Impress ⭐ | Roleplay & Avatar Sim | 40.0K | $581K | $15 |
-| [❄️PLUS DAYS] Murderers VS Sheriffs | Action | 32.1K | $578K | $18 |
-| DONT SPLASH | Obby & Platformer | 9.8K | $558K | $57 |
-| [PLUS DAYS] Tap Simulator REBORN | Simulation | 28.6K | $548K | $19 |
-| LifeTogether 🏠 RP | Roleplay & Avatar Sim | 22.1K | $543K | $25 |
-| [🐉UPD 11 PART 1🎃] King Legacy | RPG | 25.8K | $521K | $20 |
-| Sol's RNG x Ado | Simulation | 50.1K | $483K | $9.65 |
-| 100 Miles Down the River | Survival | 34.4K | $481K | $14 |
+| Steal An Egg | Simulation | 629.2K | $8.0M | $13 |
+| Blox Fruits | RPG | 355.9K | $2.8M | $7.88 |
+| Throw Food For Animals | Simulation | 82.7K | $2.2M | $27 |
+| Brookhaven 🏡RP | Roleplay & Avatar Sim | 327.2K | $1.9M | $5.76 |
+| Murder Mystery 2 | Survival | 125.1K | $1.7M | $14 |
+| [DAY 8 🎁] Adopt Me! | Roleplay & Avatar Sim | 806.3K | $1.6M | $1.96 |
+| RIVALS | Shooter | 125.9K | $1.4M | $11 |
+| 99 Nights in the Forest 🔦 | Survival | 158.6K | $1.0M | $6.31 |
+| 🎁 [FREE GIFT] Pet Simulator 99! 🎉 | Simulation | 165.0K | $999K | $6.05 |
+| Break and Steal an Egg | Simulation | 15.2K | $990K | $65 |
+| Catalog Avatar Creator | Shopping | 53.1K | $857K | $16 |
+| [🩷UPD 21.5⛩️] Anime Adventures | Strategy | 58.4K | $819K | $14 |
+| Snipe For Animals | Simulation | 157.9K | $775K | $4.90 |
+| Fisch ❄️ [NORTHSTAR CRASH] | Simulation | 77.6K | $760K | $9.79 |
+| [☀️UPD 11.5🌙] Anime Crusaders X | Strategy | 88.2K | $744K | $8.44 |
+| Bee Swarm Simulator | Simulation | 54.6K | $688K | $13 |
+| [☁️UPD] Fish It! 🐟 | Simulation | 72.9K | $682K | $9.37 |
+| Jujutsu Shenanigans | Action | 84.3K | $657K | $7.79 |
+| Steal a Brainrot | Simulation | 75.3K | $652K | $8.67 |
+| [UPD] Volleyball Legends | Sports & Racing | 39.8K | $604K | $15 |
+| 🔪 Violence District | Survival | 33.4K | $582K | $17 |
+| Dress To Impress ⭐ | Roleplay & Avatar Sim | 40.2K | $579K | $14 |
+| [❄️PLUS DAYS] Murderers VS Sheriffs | Action | 34.1K | $578K | $17 |
+| DONT SPLASH | Obby & Platformer | 9.7K | $545K | $56 |
+| Tap Simulator REBORN | Simulation | 26.6K | $543K | $20 |
+| LifeTogether 🏠 RP | Roleplay & Avatar Sim | 22.4K | $543K | $24 |
+| [🐉UPD 11 PART 1🎃] King Legacy | RPG | 25.1K | $522K | $21 |
+| Sol's RNG x Ado | Simulation | 50.0K | $485K | $9.69 |
+| [🎄] 100 Miles Down the River | Survival | 33.9K | $481K | $14 |
 | One Block Horrors But Gun | Survival | 58.4K | $477K | $8.17 |
-| The Strongest Battlegrounds | Action | 47.3K | $470K | $9.94 |
-| Attack on Titan Revolution | RPG | 33.5K | $464K | $14 |
-| 🌻 Dandy's World [1.0] | Survival | 61.7K | $462K | $7.48 |
-| Clean The Ballpit!  | Simulation | 22.9K | $443K | $19 |
-| untitled monkey game | Survival | 36.3K | $442K | $12 |
-| [🏆UPD+💰X2] Cameraman Tower Defense | Strategy | 14.1K | $435K | $31 |
-| Throw An Egg Into Space | Simulation | 40.9K | $406K | $9.94 |
-| [🛡️CLANS] Voxel Wars | Shooter | 21.6K | $404K | $19 |
-| Fling Things and People | Simulation | 28.8K | $398K | $14 |
-| [ALPHA] Practical Basketball | Sports & Racing | 25.5K | $389K | $15 |
-| Throw a Seed | Simulation | 18.4K | $383K | $21 |
-| [💈] Barber Empire  | Simulation | 13.8K | $380K | $28 |
-| 🦖 Creatures of Sonaria ✨ Survive Kaiju A | Roleplay & Avatar Sim | 21.0K | $374K | $18 |
-| Steal with Spider Arms🕷️ | Simulation | 34.3K | $369K | $11 |
-| [🎄XMAS] Toilet Tower Defense | Strategy | 53.9K | $368K | $6.83 |
-| [SURVIVAL] NIGHT WITH OPAH | Survival | 13.9K | $364K | $26 |
-| [UPD 2] STAND OUT | RPG | 21.3K | $352K | $17 |
-| [❄️] Steal an Anime Pack | Simulation | 29.2K | $346K | $12 |
-| [WINTER!] Illegal Soccer | Sports & Racing | 25.3K | $345K | $14 |
-| The Great Build | Entertainment | 470 | $336K | $715 |
+| The Strongest Battlegrounds | Action | 47.3K | $469K | $9.91 |
+| Attack on Titan Revolution | RPG | 33.3K | $462K | $14 |
+| 🌻 Dandy's World [1.0] | Survival | 62.2K | $459K | $7.38 |
+| untitled monkey game | Survival | 36.4K | $450K | $12 |
+| Clean The Ballpit!  | Simulation | 22.4K | $444K | $20 |
+| Throw An Egg Into Space | Simulation | 41.3K | $438K | $11 |
+| [🏆UPD+💰X2] Cameraman Tower Defense | Strategy | 13.5K | $429K | $32 |
+| Voxel Wars | Shooter | 21.3K | $405K | $19 |
+| Fling Things and People | Simulation | 28.4K | $398K | $14 |
+| [ALPHA] Practical Basketball | Sports & Racing | 26.1K | $387K | $15 |
+| [🎄XMAS] Toilet Tower Defense | Strategy | 54.6K | $380K | $6.95 |
+| Throw a Seed | Simulation | 17.0K | $379K | $22 |
+| Steal with Spider Arms🕷️ | Simulation | 32.3K | $376K | $12 |
+| [💈] Barber Empire  | Simulation | 13.3K | $375K | $28 |
+| 🦖 Creatures of Sonaria ✨ Survive Kaiju A | Roleplay & Avatar Sim | 21.2K | $375K | $18 |
+| [SURVIVAL] NIGHT WITH OPAH | Survival | 13.0K | $364K | $28 |
+| [❄️] Steal an Anime Pack | Simulation | 29.9K | $354K | $12 |
+| [UPD 2] STAND OUT | RPG | 21.6K | $351K | $16 |
+| Realistic Ragdoll Traps | Simulation | 31.9K | $344K | $11 |
+| [WINTER!] Illegal Soccer | Sports & Racing | 25.5K | $344K | $13 |
 ## What games sell (game passes)
 
 - 🎟️ Best earners per player sell **7** passes (others: 6)
 - Most common prices: R$199, R$99, R$299, R$149, R$249
-- What they sell: 2x / multiplier (69%), VIP (50%), auto / skip (39%), luck (21%)
+- What they sell: 2x / multiplier (70%), VIP (50%), auto / skip (40%), luck (21%)
 - Passes are only ~1/5 of a top game's money — developer products (bundles R$799–1,499, currency packs) make ~3/4 but aren't public
 
 | Genre | Games checked | Typical passes | Typical price | Common prices | Most common kinds |
 |---|---|---|---|---|---|
 | Simulation | 282 | 8 | R$199 | R$199, R$99, R$299, R$149 | 2x / multiplier 72%, VIP 48%, auto / skip 45% |
-| Survival | 89 | 4 | R$249 | R$299, R$199, R$149, R$99 | 2x / multiplier 48%, VIP 35%, auto / skip 18% |
+| Survival | 90 | 4 | R$247 | R$299, R$199, R$149, R$99 | 2x / multiplier 48%, VIP 34%, auto / skip 18% |
 | Action | 55 | 5 | R$327 | R$399, R$199, R$99, R$499 | VIP 40%, 2x / multiplier 36%, auto / skip 27% |
 | Roleplay & Avatar Sim | 45 | 10 | R$299 | R$299, R$199, R$399, R$99 | VIP 51%, 2x / multiplier 31%, auto / skip 27% |
 | Obby & Platformer | 35 | 8 | R$99 | R$99, R$25, R$299, R$199 | 2x / multiplier 49%, auto / skip 46%, VIP 34% |
