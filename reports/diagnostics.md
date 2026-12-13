@@ -1,81 +1,82 @@
-# Diagnostics · 2026-11-28
+# Diagnostics · 2026-12-13
 
-_generated 2026-11-28T01:50:24Z · models retrained in memory only_
+_generated 2026-12-13T10:54:58Z · models retrained in memory only_
 
 ## Tables and coverage
 
-- games: 9,727
-- daily: 302,107
-- hourly: 1,378,354
-- alerts: 7,396
-- predictions: 2,195
-- backfill: 5,692
-- trend_feats: 25,752
-- promo_preds: 91,895
-- theme_daily: 72,965
-- theme_preds: 30,875
-- hold_weekly: 18,623
-- engage_weekly: 25,026
-- fc_preds: 38,725
-- cp_fires: 299
-- renames: 7,340
-- effects: 6,465
-- upstream: 159,275
-- database file: 225 MB
-- daily covers 2026-07-26 → 2026-11-27 (125 days)
+- games: 10,884
+- daily: 353,340
+- hourly: 1,464,552
+- alerts: 10,662
+- predictions: 3,137
+- backfill: 6,538
+- trend_feats: 38,054
+- promo_preds: 124,030
+- theme_daily: 92,818
+- theme_preds: 45,643
+- hold_weekly: 21,164
+- engage_weekly: 29,229
+- fc_preds: 59,316
+- cp_fires: 450
+- renames: 10,399
+- effects: 9,568
+- upstream: 209,038
+- database file: 258 MB
+- daily covers 2026-07-26 → 2026-12-13 (141 days)
 
 game-days per day, last 21 days (live / backfill / other):
-- 2026-11-07: 2,712 / 1,489 / 120 · most readings of one game that day (≈ runs): 306
-- 2026-11-08: 2,721 / 1,414 / 150 · most readings of one game that day (≈ runs): 305
-- 2026-11-09: 2,911 / 1,348 / 158 · most readings of one game that day (≈ runs): 313
-- 2026-11-10: 3,131 / 1,229 / 169 · most readings of one game that day (≈ runs): 303
-- 2026-11-11: 3,093 / 1,049 / 188 · most readings of one game that day (≈ runs): 302
-- 2026-11-12: 3,159 / 807 / 172 · most readings of one game that day (≈ runs): 302
-- 2026-11-13: 3,277 / 719 / 207 · most readings of one game that day (≈ runs): 275
-- 2026-11-14: 3,028 / 663 / 199 · most readings of one game that day (≈ runs): 295
-- 2026-11-15: 3,124 / 563 / 171 · most readings of one game that day (≈ runs): 303
-- 2026-11-16: 3,107 / 489 / 176 · most readings of one game that day (≈ runs): 289
-- 2026-11-17: 3,208 / 392 / 193 · most readings of one game that day (≈ runs): 294
-- 2026-11-18: 3,126 / 341 / 174 · most readings of one game that day (≈ runs): 293
-- 2026-11-19: 3,358 / 247 / 182 · most readings of one game that day (≈ runs): 291
-- 2026-11-20: 3,112 / 229 / 192 · most readings of one game that day (≈ runs): 294
-- 2026-11-21: 2,936 / 180 / 206 · most readings of one game that day (≈ runs): 294
-- 2026-11-22: 2,887 / 139 / 219 · most readings of one game that day (≈ runs): 294
-- 2026-11-23: 2,921 / 92 / 232 · most readings of one game that day (≈ runs): 291
-- 2026-11-24: 2,798 / 76 / 218 · most readings of one game that day (≈ runs): 295
-- 2026-11-25: 2,929 / 20 / 214 · most readings of one game that day (≈ runs): 294
-- 2026-11-26: 2,882 / 20 / 219 · most readings of one game that day (≈ runs): 296
-- 2026-11-27: 2,880 / 5 / 0 · most readings of one game that day (≈ runs): 278
-- alerts: 2026-10-22 → 2026-11-27 (37 distinct)
-- trend_feats: 2026-10-26 → 2026-11-27 (33 distinct)
-- promo_preds: 2026-10-24 → 2026-11-27 (35 distinct)
-- theme_daily: 2026-08-25 → 2026-11-26 (94 distinct)
-- hold_weekly: 2026-09-02 → 2026-11-25 (13 distinct)
-- engage_weekly: 2026-09-02 → 2026-11-25 (13 distinct)
+- 2026-11-22: 2,887 / 279 / 218 · most readings of one game that day (≈ runs): 294
+- 2026-11-23: 2,921 / 238 / 231 · most readings of one game that day (≈ runs): 291
+- 2026-11-24: 2,798 / 248 / 217 · most readings of one game that day (≈ runs): 295
+- 2026-11-25: 2,929 / 204 / 212 · most readings of one game that day (≈ runs): 294
+- 2026-11-26: 2,882 / 222 / 217 · most readings of one game that day (≈ runs): 296
+- 2026-11-27: 2,880 / 214 / 189 · most readings of one game that day (≈ runs): 295
+- 2026-11-28: 2,859 / 208 / 200 · most readings of one game that day (≈ runs): 294
+- 2026-11-29: 607 / 250 / 577 · most readings of one game that day (≈ runs): 162
+- 2026-11-30: 2,962 / 186 / 0 · most readings of one game that day (≈ runs): 290
+- 2026-12-01: 550 / 263 / 619 · most readings of one game that day (≈ runs): 185
+- 2026-12-02: 2,539 / 195 / 213 · most readings of one game that day (≈ runs): 292
+- 2026-12-03: 2,549 / 172 / 229 · most readings of one game that day (≈ runs): 289
+- 2026-12-04: 2,905 / 127 / 190 · most readings of one game that day (≈ runs): 286
+- 2026-12-05: 3,075 / 119 / 177 · most readings of one game that day (≈ runs): 60
+- 2026-12-06: 2,864 / 99 / 201 · most readings of one game that day (≈ runs): 24
+- 2026-12-07: 3,004 / 96 / 176 · most readings of one game that day (≈ runs): 24
+- 2026-12-08: 2,933 / 52 / 173 · most readings of one game that day (≈ runs): 24
+- 2026-12-09: 2,814 / 54 / 182 · most readings of one game that day (≈ runs): 24
+- 2026-12-10: 2,528 / 44 / 205 · most readings of one game that day (≈ runs): 24
+- 2026-12-11: 2,778 / 27 / 173 · most readings of one game that day (≈ runs): 24
+- 2026-12-12: 2,523 / 14 / 0 · most readings of one game that day (≈ runs): 24
+- 2026-12-13: 2,520 / 5 / 0 · most readings of one game that day (≈ runs): 4
+- alerts: 2026-10-22 → 2026-12-13 (52 distinct)
+- trend_feats: 2026-10-26 → 2026-12-12 (47 distinct)
+- promo_preds: 2026-10-24 → 2026-12-12 (49 distinct)
+- theme_daily: 2026-08-25 → 2026-12-11 (109 distinct)
+- hold_weekly: 2026-09-02 → 2026-12-09 (15 distinct)
+- engage_weekly: 2026-09-02 → 2026-12-09 (15 distinct)
 
-state.json: 5.6 MB · biggest keys:
-- games: 2.47 MB
-- rbx_direct: 1.05 MB
-- src: 1.00 MB
-- upstream: 0.28 MB
-- icon_changes: 0.21 MB
+state.json: 4.9 MB · biggest keys:
+- games: 2.21 MB
+- src: 0.87 MB
+- rbx_direct: 0.75 MB
+- upstream: 0.27 MB
+- icon_changes: 0.20 MB
+- ins: 0.17 MB
+- hold: 0.17 MB
 - icons: 0.16 MB
-- hold: 0.16 MB
-- ins: 0.15 MB
-- stick: 0.12 MB
-- alert_queue: 0.09 MB
-- alerts: 0.08 MB
+- stick: 0.10 MB
+- alerts: 0.09 MB
 - rw_trends: 0.08 MB
+- tag_seen: 0.07 MB
 
 _0.1s_
 
 ## How often games are really read
 
-readings per game on 2026-11-27 (10th / 25th / median / 75th / 90th percentile), by the game's daily high:
-- <500: 370 games · 1 / 2 / 3 / 3 / 3 · 28% have under 3 readings
-- 500–2K: 1,301 games · 1 / 2 / 3 / 3 / 3 · 42% have under 3 readings
-- 2K–10K: 984 games · 3 / 3 / 3 / 3 / 3 · 4% have under 3 readings
-- 10K+: 225 games · 3 / 3 / 3 / 3 / 3 · 0% have under 3 readings
+readings per game on 2026-12-12 (10th / 25th / median / 75th / 90th percentile), by the game's daily high:
+- <500: 365 games · 1 / 1 / 1 / 1 / 1 · 100% have under 3 readings
+- 500–2K: 1,079 games · 1 / 1 / 1 / 1 / 1 · 100% have under 3 readings
+- 2K–10K: 895 games · 1 / 1 / 1 / 1 / 1 · 100% have under 3 readings
+- 10K+: 184 games · 1 / 1 / 1 / 1 / 1 · 100% have under 3 readings
 
 hour-adjusted daily average ÷ daily high (games with 8+ readings) — the code assumes 0.75 when a day has under 3 readings:
 - <500: —
@@ -88,454 +89,440 @@ _0.0s_
 ## Alerts, updates, breakouts
 
 alerts by kind: total · first day · last day · last 7 days
-- abroad: 1935 · 2026-10-26 · 2026-11-27 · 572
-- surge: 1780 · 2026-10-23 · 2026-11-27 · 351
-- copy: 1272 · 2026-10-23 · 2026-11-27 · 367
-- new: 1254 · 2026-10-22 · 2026-11-27 · 180
-- early: 397 · 2026-10-22 · 2026-11-27 · 84
-- breakout: 271 · 2026-10-23 · 2026-11-27 · 30
-- chart: 134 · 2026-10-22 · 2026-11-27 · 23
-- update: 110 · 2026-10-22 · 2026-11-27 · 22
-- longterm: 89 · 2026-10-24 · 2026-11-26 · 14
-- heat: 86 · 2026-10-25 · 2026-11-27 · 13
-- studio: 59 · 2026-10-28 · 2026-11-27 · 14
-- predict: 9 · 2026-10-30 · 2026-11-08 · 0
+- abroad: 2902 · 2026-10-26 · 2026-12-13 · 505
+- surge: 2543 · 2026-10-23 · 2026-12-13 · 376
+- copy: 2006 · 2026-10-23 · 2026-12-13 · 424
+- new: 1706 · 2026-10-22 · 2026-12-13 · 182
+- early: 527 · 2026-10-22 · 2026-12-13 · 66
+- breakout: 328 · 2026-10-23 · 2026-12-12 · 19
+- chart: 180 · 2026-10-22 · 2026-12-12 · 19
+- update: 144 · 2026-10-22 · 2026-12-13 · 11
+- heat: 117 · 2026-10-25 · 2026-12-13 · 22
+- longterm: 114 · 2026-10-24 · 2026-12-10 · 15
+- studio: 82 · 2026-10-28 · 2026-12-12 · 10
+- predict: 13 · 2026-10-30 · 2026-12-10 · 4
 
-update events kept in memory: 400 (cap 400) · with a day-3 result: 2 · dates 2026-11-22 → 2026-11-27
-icon/title changes in memory: 2000 · kinds: {"icon": 352, "title": 1648}
-breakouts logged: 317 · days from breakout to peak, all: 0 / 0 / 1 / 6 / 8 · only those 14+ days old (232): 0 / 0 / 1 / 7 / 9
+update events kept in memory: 400 (cap 400) · with a day-3 result: 1 · dates 2026-12-07 → 2026-12-13
+icon/title changes in memory: 2000 · kinds: {"icon": 361, "title": 1639}
+breakouts logged: 410 · days from breakout to peak, all: 0 / 0 / 2 / 7 / 10 · only those 14+ days old (338): 0 / 0 / 2 / 7 / 10
 
 _0.0s_
 
 ## Plumbing: runs, alert cards, sources, backup
 
-last full run: 2026-11-27T22:38:46.330137+00:00 · RoWatcher requests by day: {"2026-11-24": 111, "2026-11-25": 171, "2026-11-26": 168, "2026-11-27": 169}
-alert cards by day: {"2026-11-24": 12, "2026-11-25": 12, "2026-11-26": 12, "2026-11-27": 15} · pings: {"2026-11-24": 6, "2026-11-25": 6, "2026-11-26": 6, "2026-11-27": 6}
-alerts waiting for a slot: 112 · strongest: 0.38 🏆 Proven studio launched: Crocodile Play; 0.38 🔥 Heating up on 2 platforms: Homeless Si; 0.34 🚀 Trend Score 39: Throw Brains For Zombi; 0.34 🚀 Trend Score 38: Ragdoll Samurai; 0.33 🆕 Just crossed 2.0K players: mymy clicke
-yesterday's alert priorities: 263 alerts · top 12th = 0.3801 · 0.0824 / 0.104 / 0.153 / 0.22 / 0.31
+last full run: 2026-12-13T03:04:05.866048+00:00 · RoWatcher requests by day: {"2026-12-10": 57, "2026-12-11": 122, "2026-12-12": 63, "2026-12-13": 62}
+alert cards by day: {"2026-12-10": 9, "2026-12-11": 11, "2026-12-12": 9, "2026-12-13": 4} · pings: {"2026-12-10": 4, "2026-12-11": 6, "2026-12-12": 4, "2026-12-13": 2}
+alerts waiting for a slot: 82 · strongest: 0.34 🔥 Heating up on 2 platforms: LETHAL APE ; 0.32 🚀 Surging: Cross Country 🚗 [Road Trip]; 0.30 🚀 Surging: Road to Area 51; 0.28 🚀 Surging: IT HELPS YOU CLEAN; 0.28 🆕 Just crossed 2.0K players: [🕺] In This
+yesterday's alert priorities: 200 alerts · top 12th = 0.3495 · 0.0706 / 0.088 / 0.103 / 0.174 / 0.311
 
 alert type → chance it's followed by an explosion (starting guess → now, matured alerts behind it):
-- chart: 0.350 → 0.468 (57 matured)
+- chart: 0.350 → 0.485 (114 matured)
+- heat: 0.250 → 0.302 (33 matured)
 - trend: 0.300 → 0.300 (0 matured)
-- heat: 0.250 → 0.258 (11 matured)
-- predict: 0.350 → 0.250 (8 matured)
-- breakout: 0.180 → 0.220 (119 matured)
-- studio: 0.200 → 0.207 (9 matured)
+- predict: 0.350 → 0.276 (9 matured)
+- breakout: 0.180 → 0.246 (247 matured)
+- update: 0.050 → 0.214 (8 matured)
 - cp: 0.200 → 0.200 (0 matured)
 - theme: 0.200 → 0.200 (0 matured)
-- update: 0.050 → 0.185 (7 matured)
-- surge: 0.100 → 0.153 (268 matured)
 - bridge: 0.150 → 0.150 (0 matured)
 - future: 0.150 → 0.150 (0 matured)
-- abroad: 0.090 → 0.119 (315 matured)
-- copy: 0.080 → 0.104 (120 matured)
-- longterm: 0.120 → 0.083 (45 matured)
-- new: 0.055 → 0.082 (491 matured)
-- early: 0.040 → 0.055 (86 matured)
+- surge: 0.100 → 0.114 (685 matured)
+- abroad: 0.090 → 0.102 (681 matured)
+- longterm: 0.120 → 0.089 (74 matured)
+- studio: 0.200 → 0.088 (48 matured)
+- copy: 0.080 → 0.088 (454 matured)
+- new: 0.055 → 0.071 (1101 matured)
+- early: 0.040 → 0.060 (159 matured)
 
-outside sources last worked: {"steam": "2026-11-27T04:21:16.818700+00:00", "wikipedia": "2026-11-27T04:21:16.818700+00:00", "calendar": "2026-11-27T04:21:16.818700+00:00", "yt_trending": "2026-11-27T22:38:46.330137+00:00"}
-outside sources failing today: {} · Wikipedia days held: ['2026-11-18', '2026-11-19', '2026-11-20', '2026-11-21', '2026-11-22', '2026-11-23', '2026-11-24', '2026-11-25', '2026-11-26']
-backfill by status: {"error:1": 27, "error:2": 20, "error:3": 361, "ok": 3238, "ok-old": 1437, "ok2": 609}
-worldwide trending lists last read: 2026-11-27T22:38:46.330137+00:00 · games in them: 134 · theme words saved for search: ['rebirth', 'bridge', 'team', 'cart', 'guess', 'anomaly', 'zombies', 'project', 'backrooms', 'dig']
-title tags currently treated as Roblox events: {"the hollow": "2026-10-26", "thanksgiving": "2026-11-24"}
-backup: encrypted backup saved (62.5 MB)
+outside sources last worked: {"steam": "2026-12-13T03:04:05.866048+00:00", "wikipedia": "2026-12-13T03:04:05.866048+00:00", "calendar": "2026-12-13T03:04:05.866048+00:00", "yt_trending": "2026-12-13T03:04:05.866048+00:00"}
+outside sources failing today: {} · Wikipedia days held: ['2026-12-04', '2026-12-05', '2026-12-06', '2026-12-07', '2026-12-08', '2026-12-09', '2026-12-10', '2026-12-11', '2026-12-12']
+backfill by status: {"error:1": 52, "error:2": 31, "error:3": 423, "ok": 3894, "ok-old": 1529, "ok2": 609}
+worldwide trending lists last read: 2026-12-13T03:04:05.866048+00:00 · games in them: 139 · theme words saved for search: ['winter', 'snow', 'monkey', 'pets', 'kill', 'card', 'race', 'zero', 'would', 'time']
+title tags currently treated as Roblox events: {"thanksgiving": "2026-11-24", "plus days": "2026-12-05", "advent": "2026-12-05"}
+backup: encrypted backup saved (72.1 MB)
 
 _0.0s_
 
 ## Digest and weekly cards, built from today's data (not posted)
 
-daily digest: 5 cards built — 📊 Daily digest · Sat 28 Nov · 🎮 Games to watch · 🌱 Trends · 🔮 Coming up & outside Roblox · 👀 Watchlist
+daily digest: 5 cards built — 📊 Daily digest · Sun 13 Dec · 🎮 Games to watch · 🌱 Trends · 🔮 Coming up & outside Roblox · 👀 Watchlist
 
-weekly report: 9 cards built — 🗓️ Weekly report · week to Sat 28 Nov · 🧭 Mechanics: biggest moves · 🧠 What Roblox's algorithm is rewarding · 🏛️ Long-term games · ⏱ Engagement (from badges) · 🧩 What lasting games have in common · 📈 Forecasts & how long hits last · 🛠️ Do updates, icons and titles help? · 🔬 Are the predictions working?
+weekly report: 9 cards built — 🗓️ Weekly report · week to Sun 13 Dec · 🧭 Mechanics: biggest moves · 🧠 What Roblox's algorithm is rewarding · 🏛️ Long-term games · ⏱ Engagement (from badges) · 🧩 What lasting games have in common · 📈 Forecasts & how long hits last · 🛠️ Do updates, icons and titles help? · 🔬 Are the predictions working?
 
-**📊 Daily digest · Sat 28 Nov**
-🚀 **Biggest riser:** [The Great Build](https://www.roblox.com/games/98487757108234) — ×39.4 to 24.0K
-🔥 **Hottest across platforms:** [Homeless Simulator](https://www.roblox.com/games/118697556586883) — heat 80
-⏱ **Most playtime per player:** [(🏦HEISTS) Criminal Simulator 💰](https://www.roblox.com/games/83048653078891) — 87 min/day
-🔮 **Coming up:** Blade Runner 2099 (out 4 days ago) — ✨ not on Roblox yet
-⚠️ **Watchlist falling:** Kukirin Life -63% week on week
-📥 **Also flagged** (didn't make the day's 12 alert cards; strongest first): 🚀 Trend Score 58: RUN FROM THE DOGS!!; 📈 Entered Roblox's algorithm charts: [🏴‍☠️] Throw a Friend for Monsters; 📈 Entered Roblox's algorithm charts: 🌎 In This World; 🚀 Surging: [W5🌏]+1 Solo Hunter Evolution⚔️; 🚀 Surging:  RO-CAM [1MILLIONVISITS] (+35 more)
+**📊 Daily digest · Sun 13 Dec**
+🚀 **Biggest riser:** [Clean a Pool!💦](https://www.roblox.com/games/105806886567421) — ×24.8 to 25.5K
+🔥 **Hottest across platforms:** [LETHAL APE MORPH](https://www.roblox.com/games/100348186435194) — heat 83
+⏱ **Most playtime per player:** [(🎄UPD) Chop a Tree and Grow an Egg](https://www.roblox.com/games/86473586185495) — 65 min/day
+🔮 **Coming up:** Avengers: Doomsday (in 2 days) — ✨ not on Roblox yet
+⚠️ **Watchlist falling:** Clone Baby Care (Anomaly) -41% week on week
+📥 **Also flagged** (didn't make the day's 12 alert cards; strongest first): 🌍 Climbing abroad first: [JUPITER INCIDENT]🔑Survive Keys in Area 51🔦; 📈 Entered Roblox's algorithm charts: Real Plane Damage [CRASH PHYSICS]; 🚀 Trend Score 35: Bike Engine [NEW]; 🚀 Trend Score 36: ABC Lima Dasar! [🇮🇩]; 🌍 Climbing abroad first: Steal an Phone (+75 more)
+🎄 **Christmas season:** 14% of games are running Christmas events — growth, earnings and "trending" numbers are inflated by them; expect a broad dip when it ends
 
 **🎮 Games to watch**
-**[Homeless Simulator](https://www.roblox.com/games/118697556586883)** — 1.7K playing · 32d old · **×5.3** 🔥80 📺113.0K
-**[The Great Build](https://www.roblox.com/games/98487757108234)** — 24.0K playing · 4d old · **×39.4** 🔥72 ⏱19m 📺122.2K
-**[🌎 In This World](https://www.roblox.com/games/98272441761103)** — 21.3K playing · 24d old · **×3.5** 🔥60 ⏱38m
-**[(🦃)She Is Listening.(HORROR)](https://www.roblox.com/games/121518208893583)** — 6.7K playing · 25d old · **×2.3** 🔥59
-**[(🏦HEISTS) Criminal Simulator 💰](https://www.roblox.com/games/83048653078891)** — 26.0K playing · 51d old · **×1.3** 🔥56 ⏱87m 📺185.2K
-**[Ruby Says! (HORROR)](https://www.roblox.com/games/72746078378649)** — 2.3K playing · 14d old · **×3.0** 🔥40
-**[Throw a Seed](https://www.roblox.com/games/129081220403721)** — 34.4K playing · 21d old · **×2.1** 🔥42
-**[Climb Scary Stairs](https://www.roblox.com/games/134591419708043)** — 1.7K playing · 20d old · **×2.2** 🔥41
+**[LETHAL APE MORPH](https://www.roblox.com/games/100348186435194)** — 4.0K playing · 32d old · **×4.1** 🔥83 📺221.7K
+**[(UPD3) Anime Pixel Defense](https://www.roblox.com/games/119794779241962)** — 17.1K playing · 29d old · **×4.4** 🔥70
+**[Think Fast! Word Duel](https://www.roblox.com/games/73228667647696)** — 7.5K playing · 20d old · **×6.0** 🔥64
+**[ROB RUSH](https://www.roblox.com/games/134478737307892)** — 4.3K playing · 19d old · **×7.3** 🔥64
+**[(🎄UPD) Chop a Tree and Grow an Egg](https://www.roblox.com/games/86473586185495)** — 55.9K playing · 39d old · **×3.7** 🔥71 ⏱65m
+**[Build Your Dreams!  🔨](https://www.roblox.com/games/89435993101348)** — 14.4K playing · 21d old · **×4.6** 🔥65
+**[Road to Area 51](https://www.roblox.com/games/115862955981341)** — 128.1K playing · 28d old · **×3.8** 🔥67 ⏱37m
+**[(BETA) Fated Realms](https://www.roblox.com/games/94585002408436)** — 2.1K playing · 35d old · **×4.2** 🔥62 📺149.8K
 
-**🗓️ Weekly report · week to Sat 28 Nov**
-🧭 **Demand:** Horror +14% · Steal / brainrot -37%
-🏛️ **Most long-term genre:** Social — 74% of its games reliably hold players on weekdays (all genres: 15%)
-📏 **Stickiest young game:** [(🧑‍🍳) Giant Fish Chef](https://www.roblox.com/games/132508477538687) — 99/100
-🧠 **Roblox is reliably rewarding:** session length and like ratio
-⏱ **Most playtime (young):** [ABOVE (🐴)](https://www.roblox.com/games/124357835578554) — 153 min/player/day
+**🗓️ Weekly report · week to Sun 13 Dec**
+🎄 **Christmas season:** 14% of games are running Christmas events — growth, earnings and "trending" numbers are inflated by them; expect a broad dip when it ends
+🧭 **Demand:** Anime / fighting style +91% · Merge / clicker -23%
+🏛️ **Most long-term genre:** Social — 64% of its games reliably hold players on weekdays (all genres: 14%)
+📏 **Stickiest young game:** [(UPD3) Anime Pixel Defense](https://www.roblox.com/games/119794779241962) — 100/100
+⏱ **Most playtime (young):** [Warnetopia: Internet Cafe](https://www.roblox.com/games/106267220422944) — 136 min/player/day
 
 **🧭 Mechanics: biggest moves**
-🔴 **Steal / brainrot** · 1.2M (-37%) · 9 new · 1 hit
-🔴 **Vehicles / riding** · 342.2K (-34%) · 21 new · 1 hit
-🔴 **RNG / gacha / luck** · 1.3M (-32%) · 20 new
-🔴 **Anomaly / night shift** · 242.6K (-26%) · 3 new · 1 hit
-🔴 **Tower defense** · 147.8K (-19%) · 5 new
-🔴 **Merge / clicker** · 112.7K (-19%) · 4 new · 1 hit
-💥 46 breakouts: [The Great Build](https://www.roblox.com/games/98487757108234), [Crash Engine](https://www.roblox.com/games/81268852194868), [(🐟) Fish For Sea Anim…](https://www.roblox.com/games/90296841634441)
+🟡 **Anime / fighting style** · 1.4M (+91%) · 13 new · 1 hit
+🟡 **Eat / grow big** · 112.0K (+91%) · 6 new
+🟡 **Vehicles / riding** · 276.0K (+37%) · 18 new · 1 hit
+🟡 **Disasters / survival** · 205.8K (+36%) · 26 new · 2 hits
+🟡 **Care / baby / pets** · 1.0M (+32%) · 9 new · 1 hit
+🟡 **Roleplay / life** · 875.8K (+30%) · 19 new · 1 hit
+💥 34 breakouts: [Clean a Pool!💦](https://www.roblox.com/games/105806886567421), [(2x WEEKEND) Shadowba…](https://www.roblox.com/games/131671762297520), [Horror One Block (GUN…](https://www.roblox.com/games/83267598392288)
 
 **🧠 What Roblox's algorithm is rewarding**
-🟩🟩 session length
-🟩🟩 like ratio
-🟥🟥 weekday hold vs a typical game — _games that keep a steady crowd all week rarely jump 50% in a week, so this mostly means "already settled", not that Roblox punishes retention_
+🟥🟥🟥🟥🟥 favourite rate
 🟥🟥🟥🟥🟥🟥 revenue per player — _fast-growing games are full of new players who haven't paid yet, so this mostly means "is growing", not that Roblox punishes monetisation_
-🧪 enters a Roblox chart within 7 days: predictions the bot made scored **0.68** · top 10% came true 18% vs 6.5% overall
-🧪 players up 50%+ within 7 days: predictions the bot made scored **0.81** · top 10% came true 39% vs 8.1% overall
+🧪 enters a Roblox chart within 7 days: predictions the bot made scored **0.74** · top 10% came true 23% vs 6.9% overall
+🧪 players up 50%+ within 7 days: predictions the bot made scored **0.86** · top 10% came true 48% vs 8.9% overall
 
 **🏛️ Long-term games**
-Weekday hold is 78% the game, 22% week-to-week noise — so one good week proves little
-**Social** · 74% long-term (26/35, likely 61%–84%) ✅
-**Sports & Racing** · 27% long-term (17/64, likely 19%–36%) ✅
-**RPG** · 25% long-term (15/59, likely 17%–36%) ✅
-**Simulation** · 15% long-term (115/750, likely 13%–18%)
-**Shooter** · 16% long-term (12/73, likely 11%–25%)
-Young games already long-term: [Teach Your Granny How T…](https://www.roblox.com/games/93799361852148), [(⚔️) 1.8 KIT PVP](https://www.roblox.com/games/72393956865647), [(🏁) Steal A Scooter](https://www.roblox.com/games/107344344488571)
-Stickiest young games: [(🧑‍🍳) Giant Fish Chef](https://www.roblox.com/games/132508477538687) (99), [Homeless Simulator](https://www.roblox.com/games/118697556586883) (98), [(SCYTHE FIN) +1 Levia…](https://www.roblox.com/games/73435402573922) (98)
+Weekday hold is 77% the game, 23% week-to-week noise — so one good week proves little
+**Social** · 64% long-term (23/36, likely 50%–76%) ✅
+**Sports & Racing** · 23% long-term (16/69, likely 16%–32%) ✅
+**Action** · 17% long-term (31/186, likely 13%–22%)
+**Simulation** · 14% long-term (107/753, likely 12%–16%)
+**Shooter** · 18% long-term (14/76, likely 12%–27%)
+Young games already long-term: [Pixel Z (GOGETA ULTRA)](https://www.roblox.com/games/88379863274840), [(❄️) DONT LET IT HEAR](https://rowatcher.com/games/10773866961), [RUN FROM THE DOGS!!](https://www.roblox.com/games/84658855641517)
+Stickiest young games: [(UPD3) Anime Pixel De…](https://www.roblox.com/games/119794779241962) (100), [Bit Ghoul (KAKUJA)](https://rowatcher.com/games/10771126051) (100), [(❄️) Roll a Username](https://rowatcher.com/games/10777301850) (98)
 
 **⏱ Engagement (from badges)**
-Typical game: **48 min** per player per day (287 games measured)
-⏱ [ABOVE (🐴)](https://www.roblox.com/games/124357835578554) · **153 min** · 39.5K/day
-⏱ [(⭐UPD) My KPOP Shop!](https://www.roblox.com/games/128223803884544) · **124 min** · 94.8K/day
-⏱ [(NOW) Clean the Moon!](https://www.roblox.com/games/76678170614451) · **123 min** · 72.5K/day
-⏱ [UNDERTALE: Project Soul's (SOON)](https://rowatcher.com/games/10768613071) · **114 min** · 56.9K/day
+Typical game: **43 min** per player per day (96 games measured)
+⏱ [Warnetopia: Internet Cafe](https://www.roblox.com/games/106267220422944) · **136 min** · 118.2K/day
+⏱ [(⭐UPD 6) Anime Nexus RNG : JOJO U…](https://www.roblox.com/games/85829558919037) · **106 min** · 99.4K/day
+⏱ [(Data Fix) Jujutsu Ragdoll Sandbox](https://www.roblox.com/games/86120014865160) · **96 min** · 108.3K/day
+⏱ [คนใต้เนทีฟ - Native Southerner ](https://www.roblox.com/games/129481103505596) · **85 min** · 848.1K/day
 
 **🧩 What lasting games have in common**
-✅ leaderboards · **1.8×** as likely to be long-term (likely 1.2–2.8×, 138 games)
-✅ pets / collecting · **1.4×** as likely to be long-term (likely 1.0–1.9×, 436 games)
-🧪 Stickiness can't be checked against survival until 2026-11-25 (needs games watched from the start, 4 weeks on)
+✅ leaderboards · **1.9×** as likely to be long-term (likely 1.3–2.8×, 156 games)
+✅ pets / collecting · **1.6×** as likely to be long-term (likely 1.2–2.1×, 436 games)
+🧪 Stickiness score vs players kept 4 weeks later (weights learned on other weeks): **+0.33** (4,157 game-weeks; 0 = no link)
 
 **📈 Forecasts & how long hits last**
-📈 Peak forecasts (made on day 5): typically off by **153%**; 44% within 2× of the real peak (197 games — only rises the bot watched from their start are checked)
+📈 Peak forecasts (made on day 5): typically off by **151%**; 45% within 2× of the real peak (403 games — only rises the bot watched from their start are checked)
    ↳ not proven enough to quote numbers (needs 30+ games with 60% within 2×): the bot says "big rise ahead / more growth / near its peak" instead
-🧭 Breakout-start signal: followed by 2× players within 2 weeks **8%** of the time vs 13% for any young game (122 firings) · **alerts paused** until it beats that by 1.3× over 20+ firings
-⏳ A typical hit keeps half its peak players for **8 days** (1632 games that peaked while the bot was watching; 1145 have dropped below half so far)
-By weekday hold in the weeks BEFORE the peak: average weekday hold **13d** (215) · holds weekday players well **11d** (275) · holds them poorly **5d** (73)
-By mechanic: Battles / army **9d** (68) · Roleplay / life **8d** (65) · Vehicles / riding **8d** (54) · Sports **8d** (39)
-By genre: Social **31d** (27) · Action **10d** (126) · Shooter **10d** (57) · Party & Casual **9d** (78)
+🧭 Breakout-start signal: followed by 2× players within 2 weeks **9%** of the time vs 14% for any young game (145 firings) · **alerts paused** until it beats that by 1.3× over 20+ firings
+⏳ A typical hit keeps half its peak players for **7 days** (2432 games that peaked while the bot was watching; 1904 have dropped below half so far)
+By weekday hold in the weeks BEFORE the peak: average weekday hold **11d** (343) · holds weekday players well **9d** (430) · holds them poorly **4d** (92)
+By mechanic: Battles / army **8d** (94) · Sports **8d** (57) · Fashion / makeup **8d** (13) · Roleplay / life **7d** (98)
+By genre: Social **28d** (36) · Action **9d** (198) · Obby & Platformer **9d** (156) · RPG **9d** (71)
 
 **🛠️ Do updates, icons and titles help?**
-▫️ **Updates after a quiet week**: -4% (likely -9% to +2%) vs similar games that changed nothing · 26% beat them by 10%+ (117 measured)
-✅ **Icon changes**: +8% (likely +2% to +12%) vs similar games that changed nothing · 47% beat them by 10%+ (340 measured)
-✅ **Title changes**: +2% (likely +1% to +3%) vs similar games that changed nothing · 40% beat them by 10%+ (3374 measured)
-🖼️ 8 young games use an icon nearly identical to a hit from another studio (last 30 days)
+▫️ **Updates after a quiet week**: -2% (likely -8% to +1%) vs similar games that changed nothing · 29% beat them by 10%+ (175 measured)
+✅ **Icon changes**: +8% (likely +4% to +11%) vs similar games that changed nothing · 47% beat them by 10%+ (378 measured)
+✅ **Title changes**: +1% (likely +0% to +2%) vs similar games that changed nothing · 39% beat them by 10%+ (5072 measured)
+🖼️ 10 young games use an icon nearly identical to a hit from another studio (last 30 days)
 
 **🔬 Are the predictions working?**
-🚀 **Trend Score** — chance a young game at least doubles and passes 5,000 players within 2 weeks · now using: **starting formula, calibrated**
-• Starting formula vs real outcomes: accuracy **0.79** (likely 0.76–0.81) · its top 10% took off 23% of the time vs 7.4% for all · 11,433 snapshots over 19 days
-• Learned model: not trained yet — needs 2000+ outcomes with 60+ take-offs over 21+ days (has 11433 / 844 over 19 days)
-🎯 Explosion model: not provable yet (too few finished explosions among games watched live) — its picks aren't used
+🚀 **Trend Score** — chance a young game at least doubles and passes 5,000 players within 2 weeks · now using: **learned**
+• Starting formula vs real outcomes: accuracy **0.77** (likely 0.75–0.79) · its top 10% took off 24% of the time vs 7.7% for all · 21,791 snapshots over 34 days
+• Learned model — Honest test: accuracy **0.81** (likely between 0.78 and 0.83) · 0.5 = coin flip · top 10% picks came true **31%** of the time vs 8% for all · 10,358 predictions, each made by a model trained only on outcomes already known at the time
+🎯 Explosion model: **0.77** (0.66–0.87) · top 10% came true 6.9% vs 2.2%
 🌱 Theme model: not provable yet (too few finished breakouts among games watched live) — its picks aren't used
 
-_7.9s_
+_8.3s_
 
 ## Trend Score
 
-snapshots old enough to score: 13,845 over 20 days (2026-10-26 → 2026-11-14)
+snapshots old enough to score: 26,987 over 35 days (2026-10-26 → 2026-11-29)
 
 take-off rate by size at the time of the snapshot (took off / snapshots):
 | definition | <500 | 500–2K | 2K–10K | 10K+ | all |
 |---|---|---|---|---|---|
-| old (2× and 1,000, one day) | 240/630 (38.1%) | 1396/5997 (23.3%) | 632/4503 (14.0%) | 81/990 (8.2%) | 2349/12120 (19.4%) |
-| 2× and 5,000, one day | 26/630 (4.1%) | 403/5997 (6.7%) | 612/4503 (13.6%) | 81/990 (8.2%) | 1122/12120 (9.3%) |
-| NEW (2× and 5,000, two days) | 20/630 (3.2%) | 328/5997 (5.5%) | 478/4503 (10.6%) | 62/990 (6.3%) | 888/12120 (7.3%) |
-| 2× and 2,000, two days | 95/630 (15.1%) | 923/5997 (15.4%) | 503/4503 (11.2%) | 62/990 (6.3%) | 1583/12120 (13.1%) |
+| old (2× and 1,000, one day) | 439/1121 (39.2%) | 2554/10361 (24.7%) | 1165/8724 (13.4%) | 181/1831 (9.9%) | 4339/22037 (19.7%) |
+| 2× and 5,000, one day | 65/1121 (5.8%) | 791/10361 (7.6%) | 1124/8724 (12.9%) | 181/1831 (9.9%) | 2161/22037 (9.8%) |
+| NEW (2× and 5,000, two days) | 52/1121 (4.6%) | 662/10361 (6.4%) | 857/8724 (9.8%) | 121/1831 (6.6%) | 1692/22037 (7.7%) |
+| 2× and 2,000, two days | 206/1121 (18.4%) | 1730/10361 (16.7%) | 894/8724 (10.2%) | 121/1831 (6.6%) | 2951/22037 (13.4%) |
 
-starting formula vs the NEW outcome: {"n": 12120, "pos": 888, "auc": 0.783, "base": 0.073, "top": 0.231, "top_n": 1212, "lo": 0.758, "hi": 0.808}
-scores as shown at the time vs the NEW outcome: AUC 0.781
-- shown 50–100: 226/986 took off (23%)
-- shown 25–50: 207/953 took off (22%)
-- shown 10–25: 184/1378 took off (13%)
-- shown 0–10: 271/8803 took off (3%)
-starting-formula raw scores (10/25/50/75/90th pct): 0.0057 / 0.0108 / 0.026 / 0.127 / 0.474
-calibration of the starting formula: {"n": 12120, "pos": 888, "days": 20, "cal": {"a": 0.4444970845084585, "b": -1.5143093187746572}, "auc": 0.783, "lo": 0.758, "hi": 0.808, "base": 0.073, "top": 0.231}
-learned model status: {"day": "2026-11-28", "examples": 12120, "positives": 888, "days": 20, "trained": false, "why": "needs 2000+ outcomes with 60+ take-offs over 21+ days (has 12120 / 888 over 20 days)"}
+starting formula vs the NEW outcome: {"n": 22037, "pos": 1692, "auc": 0.773, "base": 0.077, "top": 0.238, "top_n": 2203, "lo": 0.756, "hi": 0.791}
+scores as shown at the time vs the NEW outcome: AUC 0.768
+- shown 50–100: 243/1047 took off (23%)
+- shown 25–50: 330/1366 took off (24%)
+- shown 10–25: 452/2934 took off (15%)
+- shown 0–10: 667/16690 took off (4%)
+starting-formula raw scores (10/25/50/75/90th pct): 0.00583 / 0.0106 / 0.0252 / 0.122 / 0.469
+calibration of the starting formula: {"n": 22037, "pos": 1692, "days": 35, "cal": {"a": 0.41795572076076265, "b": -1.4967352569228431}, "auc": 0.773, "lo": 0.756, "hi": 0.791, "base": 0.077, "top": 0.238}
+learned model status: {"day": "2026-12-13", "examples": 22037, "positives": 1692, "days": 35, "trained": true, "champion": "simple", "wf": {"folds": 4, "horizon": 14, "test_from": null, "lr": {"n": 10604, "pos": 848, "auc": 0.8085, "base": 0.08, "top": 0.3019, "top_n": 1060, "lo": 0.7829, "hi": 0.8399}, "gbm": {"n": 10604, "pos": 848, "auc": 0.8081, "base": 0.08, "top": 0.3217, "top_n": 1060, "lo": 0.785, "hi": 0.8348}, "p_trees_better": 0.415, "diff": -0.0009}, "honest": {"n": 10604, "pos": 848, "auc": 0.8085227668314419, "base": 0.07996982270841192, "top": 0.3018867924528302, "top_n": 1060, "lo": 0.7829092484806074, "hi": 0.839939081588482}, "test_auc": 0.8085227668314419}
 
-_12.2s_
+_27.7s_
 
 ## Weekday hold: old vs new definition
 
-**OLD: Tue–Wed vs Sat–Sun** — games rated: 3,412 · weeks rated per game: 1 / 1 / 3 / 7 / 8 · week-to-week rank correlation: 0.491 (9,264 pairs) · share of one week's spread that is the game itself: 0.721 · noise sd 0.218 · old-rule 'long-term': 665 of 2500 with 2+ weeks (27%)
-**NEW: Mon–Wed vs two busiest of Fri–Sun** — games rated: 3,462 · weeks rated per game: 1 / 1 / 3 / 7 / 8 · week-to-week rank correlation: 0.502 (9,354 pairs) · share of one week's spread that is the game itself: 0.783 · noise sd 0.203 · old-rule 'long-term': 706 of 2537 with 2+ weeks (28%)
+**OLD: Tue–Wed vs Sat–Sun** — games rated: 3,804 · weeks rated per game: 1 / 1 / 3 / 6 / 7 · week-to-week rank correlation: 0.459 (7,577 pairs) · share of one week's spread that is the game itself: 0.689 · noise sd 0.235 · old-rule 'long-term': 628 of 2574 with 2+ weeks (24%)
+**NEW: Mon–Wed vs two busiest of Fri–Sun** — games rated: 3,811 · weeks rated per game: 1 / 1 / 3 / 5 / 7 · week-to-week rank correlation: 0.495 (7,696 pairs) · share of one week's spread that is the game itself: 0.769 · noise sd 0.208 · old-rule 'long-term': 683 of 2625 with 2+ weeks (26%)
 
 games the OLD measure flattered most (old ÷ new relative hold):
-- وين فهد رعب😨 — ×2.21 (2 weeks)
-- Napoleonic Wars — ×2.04 (3 weeks)
-- Malam Bersama Kaka [HOROR] — ×1.90 (3 weeks)
+- شالية الفهد RP — ×2.21 (2 weeks)
+- Defend Your Base From Scary Worm — ×2.03 (2 weeks)
+- SpongeBob Tower Defense🍍 — ×1.85 (3 weeks)
 - 100 Player Floor Is LAVA! 🔥 — ×1.85 (2 weeks)
 - Save an Egg — ×1.84 (3 weeks)
-- [🎵 Maestro🎶] Mermaid Isle 🌊 — ×1.78 (2 weeks)
-- Defend Your Base From Scary Worm — ×1.76 (4 weeks)
-- [UPD!] Super Head Soccer 🎃 — ×1.71 (2 weeks)
+- Napoleonic Wars — ×1.72 (4 weeks)
 - [🎃] Shoot For Eggs — ×1.68 (2 weeks)
-- +1 Car Vs Platforms — ×1.57 (3 weeks)
+- Malam Bersama Kaka [HOROR] — ×1.49 (4 weeks)
 - [TRENDING🎶] Dance Troll Tower 2 — ×1.48 (2 weeks)
 - [⚔️] Steal a Nito — ×1.45 (2 weeks)
+- [⏳NOW!] Taxi Sim Berlin — ×1.44 (2 weeks)
+- Indo Voice — ×1.43 (2 weeks)
 
-after the new rule: hold_meta {"week": "2026-11-25", "weekend": ["2026-11-21", "2026-11-22"], "weekday": ["2026-11-24", "2026-11-25"], "benchmark": 0.715, "roblox": 0.711, "weeks": 8, "reliability": 0.783, "noise_sd": 0.203} · long-term 290 · promising 313
-- [EVENT🦃] Noob Incremental — 1.522× over 8 weeks (z 6.04) · 5.5K
-- [UPD 14] Defeat Anime RNG  — 1.514× over 8 weeks (z 5.96) · 6.6K
-- 🦃 [TURKEY] Pet Simulator 99! 🍁 — 1.525× over 7 weeks (z 5.71) · 73.7K
-- TANPANAMA — 1.484× over 8 weeks (z 5.68) · 4.6K
-- [PAINT MAGIC!] Clover Retribution — 1.499× over 7 weeks (z 5.48) · 2.6K
-- Teach Your Granny How To Drive! 🎙️ — 1.683× over 4 weeks (z 5.47) · 5.6K
-- Forest Market — 1.463× over 8 weeks (z 5.47) · 4.0K
-- [⚔️] 1.8 KIT PVP — 1.663× over 4 weeks (z 5.35) · 8.6K
-- [🌎W12] Throw a Coin — 1.448× over 8 weeks (z 5.33) · 2.9K
-- 🤠 Tap Simulator REBORN — 1.52× over 6 weeks (z 5.27) · 49.4K
-- Sol's RNG [ Part 2 🎃 ] — 1.425× over 8 weeks (z 5.1) · 41.4K
-- [ Content deleted ] — 1.552× over 5 weeks (z 5.1) · 9.6K
+after the new rule: hold_meta {"week": "2026-12-09", "weekend": ["2026-12-05", "2026-12-06"], "weekday": ["2026-12-08", "2026-12-09"], "benchmark": 0.635, "roblox": 0.72, "weeks": 8, "reliability": 0.769, "noise_sd": 0.208} · long-term 284 · promising 415
+- Pixel Z [GOGETA ULTRA] — 1.878× over 3 weeks (z 5.78) · 5.6K
+- [UPD 7​⛩️​​] Noob Incremental — 1.477× over 8 weeks (z 5.52) · 5.5K
+- [PAINT MAGIC!] Clover Retribution — 1.508× over 7 weeks (z 5.46) · 2.6K
+- Forest Market [You Sell, I Offer] — 1.462× over 8 weeks (z 5.37) · 5.6K
+- Teach Your Granny How To Drive! 🎙️ — 1.678× over 4 weeks (z 5.36) · 5.6K
+- [UPD 16] Defeat Anime RNG  — 1.491× over 7 weeks (z 5.31) · 6.6K
+- [⚔️] 1.8 KIT PVP — 1.658× over 4 weeks (z 5.24) · 8.6K
+- Collect All Pets! — 1.447× over 8 weeks (z 5.22) · 3.2K
+- Driving Simulator — 1.476× over 7 weeks (z 5.18) · 5.3K
+- [🎄UPD] Fish It! 🐟 — 1.434× over 8 weeks (z 5.1) · 88.4K
+- Bee Swarm Simulator — 1.434× over 8 weeks (z 5.09) · 67.5K
+- [ Content deleted ] — 1.549× over 5 weeks (z 5.0) · 9.6K
 
-_2.0s_
+_2.1s_
 
 ## What changes do (matched comparison)
 
-games watched for publishes: 1301 · publish days seen: 5,628 · publishes after a quiet week: 218
-naive measure (day+3 vs the 3 days before), every publish: median -16.8% over 3,479 · by weekday of the publish: Mon -40% (518), Tue -24% (566), Wed +11% (429), Thu +23% (374), Fri -13% (408), Sat -17% (677), Sun -26% (507)
-measured now: 267 changes
-- icon: 571 events · 512 with complete weeks · 357 with enough twins
-- title: 5979 events · 3925 with complete weeks · 3525 with enough twins
-- update: 182 events · 160 with complete weeks · 121 with enough twins
-• ▫️ **Updates after a quiet week**: typical lift **-3%** (likely -9% to +2%) vs similar games that changed nothing · 27% beat their twins by 10%+, 40% fell 10%+ behind · 121 measured
-   ↳ the games themselves went -23% week on week while their twins went -14% — the naive before/after number is mostly that drift
-   ↳ biggest: [RAMEN🍜] Create Slime Mart (+263%), Save the Krusty Krab 🍔 (+213%), [NOW] Clean the Moon! (+172%)
-• ✅ **Icon changes**: typical lift **+8%** (likely +3% to +11%) vs similar games that changed nothing · 47% beat their twins by 10%+, 37% fell 10%+ behind · 357 measured
-   ↳ the games themselves went -21% week on week while their twins went -25% — the naive before/after number is mostly that drift
-• ✅ **Title changes**: typical lift **+2%** (likely +1% to +3%) vs similar games that changed nothing · 39% beat their twins by 10%+, 34% fell 10%+ behind · 3525 measured
-   ↳ the games themselves went -13% week on week while their twins went -12% — the naive before/after number is mostly that drift
+games watched for publishes: 1625 · publish days seen: 8,378 · publishes after a quiet week: 318
+naive measure (day+3 vs the 3 days before), every publish: median -15.9% over 5,628 · by weekday of the publish: Mon -44% (781), Tue -24% (785), Wed +10% (820), Thu +30% (746), Fri -11% (679), Sat -17% (989), Sun -34% (828)
+measured now: 458 changes
+- icon: 693 events · 615 with complete weeks · 425 with enough twins
+- title: 9057 events · 5895 with complete weeks · 5278 with enough twins
+- update: 276 events · 235 with complete weeks · 183 with enough twins
+• ▫️ **Updates after a quiet week**: typical lift **-2%** (likely -8% to +1%) vs similar games that changed nothing · 28% beat their twins by 10%+, 40% fell 10%+ behind · 183 measured
+   ↳ the games themselves went -19% week on week while their twins went -15% — the naive before/after number is mostly that drift
+   ↳ biggest: [NOW🌲] Create Slime Mart ! (+263%), Save the Krusty Krab 🍔 (+213%), [🍂] Clean the Moon! (+172%)
+• ✅ **Icon changes**: typical lift **+7%** (likely +1% to +10%) vs similar games that changed nothing · 46% beat their twins by 10%+, 36% fell 10%+ behind · 425 measured
+   ↳ the games themselves went -21% week on week while their twins went -24% — the naive before/after number is mostly that drift
+• ✅ **Title changes**: typical lift **+1%** (likely +0% to +2%) vs similar games that changed nothing · 38% beat their twins by 10%+, 35% fell 10%+ behind · 5278 measured
+   ↳ the games themselves went -14% week on week while their twins went -13% — the naive before/after number is mostly that drift
 _Lift = the game's week-on-week change divided by the median change of similar-size, similar-trend games that made no such change. Correlation still, but weekdays, natural decay and market swings are removed._
 
-_2.5s_
+_2.9s_
 
 ## Themes
 
-themes: 3,359 · calm candidate days: 48,811 · breakouts: 190 in 189 themes · history starts 2026-08-25
-themes that broke out (count · name · most games): 2× baby (15); 1× wars (26); 1× walls escape (3); 1× walls (8); 1× voxel (12); 1× verity (32); 1× untitled (18); 1× town (14); 1× together (17); 1× throw food (8); 1× throw (22); 1× thai (10); 1× tesla (4); 1× survival (43); 1× studio (11); 1× striker (4); 1× steal eggs (9); 1× steal egg (18); 1× smash (9); 1× showdown (12); 1× shoot (7); 1× shadow (4); 1× sell (18); 1× scooter (10); 1× say (3)
+themes: 3,565 · calm candidate days: 62,009 · breakouts: 222 in 218 themes · history starts 2026-08-25
+themes that broke out (count · name · most games): 2× grow (22); 2× baby (15); 2× Word Puzzle & Guessing Games (61); 2× Height & Scale Transformation Mechanics (35); 1× wars (26); 1× walls escape (3); 1× walls (8); 1× voxel (13); 1× verity (32); 1× untitled (18); 1× tree (10); 1× town (14); 1× together (17); 1× throw food (8); 1× throw (27); 1× thai (14); 1× tesla (4); 1× survival (43); 1× studio (11); 1× striker (4); 1× steal eggs (9); 1× steal egg (19); 1× spider (19); 1× smash (9); 1× showdown (12)
 
-model status: {"examples": 5032, "positives": 124, "trained": true, "day": "2026-11-28", "themes": 1492, "base_rate": 0.0246422893481717, "champion": "simple", "wf": {"folds": 0, "horizon": 21, "test_from": null}}
-- simple model, test with a 0-day purge: {"n": 2205, "pos": 43, "auc": 0.692, "base": 0.02, "top": 0.055, "top_n": 220, "lo": 0.587, "hi": 0.792} (folds 2)
+model status: {"examples": 12857, "positives": 255, "trained": true, "day": "2026-12-13", "themes": 2153, "base_rate": 0.01983355370615229, "champion": "simple", "wf": {"folds": 0, "horizon": 21, "test_from": null}}
+- simple model, test with a 0-day purge: {"n": 10030, "pos": 174, "auc": 0.767, "base": 0.017, "top": 0.074, "top_n": 1003, "lo": 0.72, "hi": 0.807} (folds 3)
 - simple model, test with a 21-day purge: {} (folds 0)
 
 top themes it would show today:
-- bridge — model 0.364 · 1 signals · 13 games, 2 hits, 1 young hits, 0 new
-- rebirth — model 0.345 · 2 signals · 4 games, 2 hits, 1 young hits, 1 new
-- Mining — model 0.315 · 1 signals · 14 games, 2 hits, 1 young hits, 0 new
-- project — model 0.308 · 1 signals · 13 games, 1 hits, 0 young hits, 0 new
-- Backrooms & Liminal Spaces — model 0.307 · 2 signals · 10 games, 2 hits, 0 young hits, 0 new
-- guess — model 0.295 · 2 signals · 14 games, 0 hits, 0 young hits, 0 new
-- anomaly — model 0.288 · 2 signals · 14 games, 2 hits, 1 young hits, 0 new
-- backrooms — model 0.243 · 1 signals · 10 games, 2 hits, 0 young hits, 0 new
-- cart — model 0.233 · 2 signals · 9 games, 1 hits, 1 young hits, 0 new
-- team — model 0.233 · 2 signals · 7 games, 2 hits, 0 young hits, 0 new
-- Anime Blade Combat System — model 0.225 · 1 signals · 14 games, 2 hits, 0 young hits, 0 new
-- Object Repair & Fixing Maintenance — model 0.209 · 1 signals · 12 games, 1 hits, 0 young hits, 0 new
+- winter — model 0.489 · 3 signals · 4 games, 2 hits, 1 young hits, 0 new
+- Backrooms & Liminal Spaces — model 0.233 · 2 signals · 7 games, 2 hits, 1 young hits, 0 new
+- snow — model 0.155 · 2 signals · 2 games, 1 hits, 1 young hits, 0 new
+- monkey — model 0.15 · 1 signals · 6 games, 2 hits, 1 young hits, 0 new
+- pets — model 0.146 · 1 signals · 9 games, 2 hits, 1 young hits, 0 new
+- Infinite & Procedural Experiences — model 0.139 · 0 signals · 9 games, 2 hits, 1 young hits, 0 new
+- kill — model 0.135 · 0 signals · 8 games, 1 hits, 1 young hits, 0 new
+- card — model 0.127 · 2 signals · 9 games, 2 hits, 1 young hits, 0 new
+- race — model 0.118 · 1 signals · 8 games, 2 hits, 0 young hits, 0 new
+- Modded OP Progression — model 0.118 · 1 signals · 4 games, 1 hits, 0 young hits, 0 new
+- Fast Reflex Gun Games — model 0.117 · 1 signals · 6 games, 2 hits, 0 young hits, 0 new
+- zero — model 0.117 · 3 signals · 6 games, 2 hits, 0 young hits, 0 new
 
 🌱 **Theme model** (a small theme "breaks out" when, after 21+ calm days, 3+ of its games under 45 days old pass 2.0K players within 21 days; established themes with more than 2 hits aren't candidates)
-• Trained on 5,032 calm theme-days from 1,492 themes; 124 (2.5%) were followed by a breakout.
+• Trained on 12,857 calm theme-days from 2,153 themes; 255 (2.0%) were followed by a breakout.
 • Honest test: not possible yet — it needs enough history to train only on outcomes that were already known (21-day outcomes).
-• Biggest drivers: number of games (+), theme growth over 7 days (+), players across the theme (+), new games this week vs last week (−), YouTube Shorts mentions (+)
+• Biggest drivers: number of games (+), players across the theme (+), theme growth over 7 days (+), new games this week vs last week (−), Roblox YouTube mentions rising (−)
 
 🔬 **Which indicators actually work** (0 theme breakouts tracked so far)
-• Too few firings to judge (under 8): 📊 in the algorithm charts (0/1)
-• No finished firings yet: 🧬 copy burst, 🐣 tiny-game burst, 🏢 3+ studios at once, ✏️ games renaming to it, 📈 theme doubled in a week, 📺 Roblox YouTube buzz, 🎮 rising on Steam, 📚 Wikipedia spike, 🔥 YouTube trending, 🟣 Twitch top games, 🗓️ in season, 🔮 upcoming release/event, 🎬 YouTube Shorts buzz
+• No finished firings yet: 🧬 copy burst, 🐣 tiny-game burst, 🏢 3+ studios at once, ✏️ games renaming to it, 📈 theme doubled in a week, 📊 in the algorithm charts, 📺 Roblox YouTube buzz, 🎮 rising on Steam, 📚 Wikipedia spike, 🔥 YouTube trending, 🟣 Twitch top games, 🗓️ in season, 🔮 upcoming release/event, 🎬 YouTube Shorts buzz
 
-_5.6s_
+_6.3s_
 
 ## Algorithm mirror
 
-**chart**: 3,955 game-days over 28 days (2026-10-24 → 2026-11-20) · 164 positive (4.1%) · games: 2,378
-**growth**: 4,631 game-days over 28 days (2026-10-24 → 2026-11-20) · 411 positive (8.9%) · games: 2,707
+**chart**: 3,761 game-days over 28 days (2026-11-08 → 2026-12-05) · 207 positive (5.5%) · games: 2,191
+**growth**: 4,640 game-days over 28 days (2026-11-08 → 2026-12-05) · 530 positive (11.4%) · games: 2,553
 
-chart: coverage {"playtime": 0.029, "returning": 0.0, "first_step": 0.016, "sessions": 0.029, "hold": 0.617, "session_len": 0.97, "like_ratio": 0.882, "fav_conv": 0.828, "rev_per_player": 0.823, "size": 1.0, "momentum": 1.0, "age": 1.0, "has_badges": 1.0}
-chart: stability {"playtime": {"w": -0.027, "lo": -0.1, "hi": 0.09, "sign": 0.517}, "first_step": {"w": 0.137, "lo": 0.034, "hi": 0.334, "sign": 1.0}, "sessions": {"w": 0.108, "lo": -0.004, "hi": 0.238, "sign": 0.9}, "hold": {"w": -0.152, "lo": -0.319, "hi": 0.047, "sign": 0.917}, "session_len": {"w": 0.213, "lo": 0.051, "hi": 0.31, "sign": 0.983}, "like_ratio": {"w": 0.098, "lo": -0.014, "hi": 0.307, "sign": 0.933}, "fav_conv": {"w": -0.3, "lo": -0.531, "hi": -0.128, "sign": 1.0}, "rev_per_player": {"w": -0.229, "lo": -0.399, "hi": -0.06, "sign": 0.967}, "size": {"w": 0.661, "lo": 0.529, "hi": 0.841, "sign": 1.0}, "momentum": {"w": 0.401, "lo": 0.307, "hi": 0.576, "sign": 1.0}, "age": {"w": -0.331, "lo": -0.474, "hi": -0.136, "sign": 1.0}, "has_badges": {"w": 0.039, "lo": -0.144, "hi": 0.174, "sign": 0.583}}
-chart: wf {"folds": 4, "horizon": 8, "test_from": null, "lr": {"n": 2103, "pos": 85, "auc": 0.6885, "base": 0.0404, "top": 0.119, "top_n": 210, "lo": 0.6365, "hi": 0.742}, "gbm": {"n": 2103, "pos": 85, "auc": 0.8024, "base": 0.0404, "top": 0.1905, "top_n": 210, "lo": 0.758, "hi": 0.8485}, "p_trees_better": 1.0, "diff": 0.1112}
+chart: coverage {"playtime": 0.032, "returning": 0.0, "first_step": 0.02, "sessions": 0.032, "hold": 0.661, "session_len": 0.91, "like_ratio": 0.928, "fav_conv": 0.836, "rev_per_player": 0.83, "size": 1.0, "momentum": 1.0, "age": 1.0, "has_badges": 1.0}
+chart: stability {"playtime": {"w": 0.054, "lo": -0.04, "hi": 0.226, "sign": 0.8}, "first_step": {"w": 0.074, "lo": -0.021, "hi": 0.216, "sign": 0.883}, "sessions": {"w": 0.042, "lo": -0.118, "hi": 0.136, "sign": 0.617}, "hold": {"w": 0.011, "lo": -0.107, "hi": 0.153, "sign": 0.55}, "session_len": {"w": 0.279, "lo": 0.156, "hi": 0.422, "sign": 1.0}, "like_ratio": {"w": 0.004, "lo": -0.117, "hi": 0.173, "sign": 0.533}, "fav_conv": {"w": -0.358, "lo": -0.525, "hi": -0.218, "sign": 1.0}, "rev_per_player": {"w": -0.061, "lo": -0.235, "hi": 0.103, "sign": 0.767}, "size": {"w": 0.43, "lo": 0.277, "hi": 0.564, "sign": 1.0}, "momentum": {"w": 0.379, "lo": 0.296, "hi": 0.553, "sign": 1.0}, "age": {"w": -0.446, "lo": -0.6, "hi": -0.276, "sign": 1.0}, "has_badges": {"w": -0.008, "lo": -0.168, "hi": 0.101, "sign": 0.733}}
+chart: wf {"folds": 4, "horizon": 8, "test_from": null, "lr": {"n": 1949, "pos": 119, "auc": 0.7386, "base": 0.0611, "top": 0.2113, "top_n": 194, "lo": 0.6924, "hi": 0.7818}, "gbm": {"n": 1949, "pos": 119, "auc": 0.8543, "base": 0.0611, "top": 0.2784, "top_n": 194, "lo": 0.8246, "hi": 0.8859}, "p_trees_better": 1.0, "diff": 0.1185}
 
-growth: coverage {"playtime": 0.07, "returning": 0.0, "first_step": 0.034, "sessions": 0.069, "hold": 0.624, "session_len": 0.974, "like_ratio": 0.899, "fav_conv": 0.845, "rev_per_player": 0.839, "size": 1.0, "momentum": 1.0, "age": 1.0, "has_badges": 1.0}
-growth: stability {"playtime": {"w": -0.111, "lo": -0.211, "hi": -0.039, "sign": 1.0}, "first_step": {"w": 0.02, "lo": -0.107, "hi": 0.203, "sign": 0.6}, "sessions": {"w": -0.007, "lo": -0.068, "hi": 0.067, "sign": 0.65}, "hold": {"w": 0.029, "lo": -0.073, "hi": 0.105, "sign": 0.633}, "session_len": {"w": 0.021, "lo": -0.068, "hi": 0.158, "sign": 0.667}, "like_ratio": {"w": -0.007, "lo": -0.067, "hi": 0.096, "sign": 0.467}, "fav_conv": {"w": -0.067, "lo": -0.143, "hi": 0.02, "sign": 0.917}, "rev_per_player": {"w": -0.36, "lo": -0.524, "hi": -0.17, "sign": 1.0}, "size": {"w": -0.312, "lo": -0.462, "hi": -0.156, "sign": 1.0}, "momentum": {"w": 0.944, "lo": 0.868, "hi": 1.05, "sign": 1.0}, "age": {"w": -0.536, "lo": -0.698, "hi": -0.416, "sign": 1.0}, "has_badges": {"w": -0.052, "lo": -0.212, "hi": 0.078, "sign": 0.833}}
-growth: wf {"folds": 4, "horizon": 8, "test_from": null, "lr": {"n": 2479, "pos": 245, "auc": 0.8457, "base": 0.0988, "top": 0.498, "top_n": 247, "lo": 0.8203, "hi": 0.8695}, "gbm": {"n": 2479, "pos": 245, "auc": 0.8617, "base": 0.0988, "top": 0.5628, "top_n": 247, "lo": 0.8327, "hi": 0.8868}, "p_trees_better": 0.88, "diff": 0.0164}
-- chart, 0-day purge: simple 0.723 · trees 0.827 · n 3267 · folds 4
-- chart, 8-day purge: simple 0.688 · trees 0.802 · n 2103 · folds 4
-- growth, 0-day purge: simple 0.846 · trees 0.872 · n 3845 · folds 4
-- growth, 8-day purge: simple 0.846 · trees 0.862 · n 2479 · folds 4
+growth: coverage {"playtime": 0.073, "returning": 0.0, "first_step": 0.035, "sessions": 0.072, "hold": 0.659, "session_len": 0.922, "like_ratio": 0.941, "fav_conv": 0.832, "rev_per_player": 0.825, "size": 1.0, "momentum": 1.0, "age": 1.0, "has_badges": 1.0}
+growth: stability {"playtime": {"w": 0.134, "lo": -0.075, "hi": 0.235, "sign": 0.65}, "first_step": {"w": -0.118, "lo": -0.207, "hi": 0.059, "sign": 0.783}, "sessions": {"w": -0.109, "lo": -0.175, "hi": -0.004, "sign": 0.967}, "hold": {"w": -0.032, "lo": -0.113, "hi": 0.027, "sign": 0.833}, "session_len": {"w": 0.044, "lo": -0.056, "hi": 0.163, "sign": 0.783}, "like_ratio": {"w": -0.035, "lo": -0.125, "hi": 0.063, "sign": 0.767}, "fav_conv": {"w": -0.194, "lo": -0.294, "hi": -0.062, "sign": 1.0}, "rev_per_player": {"w": -0.462, "lo": -0.562, "hi": -0.351, "sign": 1.0}, "size": {"w": -0.496, "lo": -0.632, "hi": -0.432, "sign": 1.0}, "momentum": {"w": 1.109, "lo": 1.013, "hi": 1.204, "sign": 1.0}, "age": {"w": -0.595, "lo": -0.691, "hi": -0.493, "sign": 1.0}, "has_badges": {"w": -0.001, "lo": -0.148, "hi": 0.131, "sign": 0.533}}
+growth: wf {"folds": 4, "horizon": 8, "test_from": null, "lr": {"n": 2498, "pos": 304, "auc": 0.8856, "base": 0.1217, "top": 0.6225, "top_n": 249, "lo": 0.8628, "hi": 0.9079}, "gbm": {"n": 2498, "pos": 304, "auc": 0.9058, "base": 0.1217, "top": 0.6787, "top_n": 249, "lo": 0.8902, "hi": 0.9221}, "p_trees_better": 0.99, "diff": 0.0199}
+- chart, 0-day purge: simple 0.733 · trees 0.835 · n 3052 · folds 4
+- chart, 8-day purge: simple 0.739 · trees 0.854 · n 1949 · folds 4
+- growth, 0-day purge: simple 0.892 · trees 0.902 · n 3822 · folds 4
+- growth, 8-day purge: simple 0.886 · trees 0.906 · n 2498 · folds 4
 
 🧠 **Algorithm mirror: what Roblox is rewarding right now**
 _Learned from which games Roblox promoted (chart entries, 50%+ growth) in the following week, after allowing for size, momentum and age. Only signals that keep their direction when the model is refitted on resampled games are listed as findings._
-🟥🟥 favourite rate (-0.18)
-🟥🟥🟥🟥 revenue per player (-0.29) — fast-growing games are full of new players who haven't paid yet, so this mostly means "is growing", not that Roblox punishes monetisation
-▫️ Unclear this week (direction flips when resampled, or measured for too few games): session length, new players reaching the next badge, sessions per player per day, like ratio, weekday hold vs a typical game, playtime per player per day
-• Model for *enters a Roblox chart within 7 days* (3,955 game-days): Honest test: accuracy **0.80** (likely between 0.76 and 0.85) · 0.5 = coin flip · top 10% picks came true **19%** of the time vs 4% for all · 2,103 predictions, each made by a model trained only on outcomes already known at the time
-  ⚙️ Using **boosted trees**: 0.80 vs 0.69 for the simple model (trees better in 100% of resamples)
-• Model for *players up 50%+ within 7 days* (4,631 game-days): Honest test: accuracy **0.85** (likely between 0.82 and 0.87) · 0.5 = coin flip · top 10% picks came true **50%** of the time vs 10% for all · 2,479 predictions, each made by a model trained only on outcomes already known at the time
-  ⚙️ Simple model kept: 0.85 vs 0.86 for boosted trees (trees better in 88% of resamples; they need 90%+ and a 0.01+ lead)
-🧪 Live check, enters a Roblox chart within 7 days: predictions the bot actually made scored 0.68; their top 10% were promoted 18% of the time vs 7% overall (57,301 predictions).
-🧪 Live check, players up 50%+ within 7 days: predictions the bot actually made scored 0.81; their top 10% were promoted 39% of the time vs 8% overall (66,473 predictions).
+🟥🟥🟥🟥 favourite rate (-0.28)
+▫️ Unclear this week (direction flips when resampled, or measured for too few games): session length, playtime per player per day, weekday hold vs a typical game, like ratio, new players reaching the next badge, sessions per player per day, revenue per player
+• Model for *enters a Roblox chart within 7 days* (3,761 game-days): Honest test: accuracy **0.85** (likely between 0.82 and 0.89) · 0.5 = coin flip · top 10% picks came true **28%** of the time vs 6% for all · 1,949 predictions, each made by a model trained only on outcomes already known at the time
+  ⚙️ Using **boosted trees**: 0.85 vs 0.74 for the simple model (trees better in 100% of resamples)
+• Model for *players up 50%+ within 7 days* (4,640 game-days): Honest test: accuracy **0.91** (likely between 0.89 and 0.92) · 0.5 = coin flip · top 10% picks came true **68%** of the time vs 12% for all · 2,498 predictions, each made by a model trained only on outcomes already known at the time
+  ⚙️ Using **boosted trees**: 0.91 vs 0.89 for the simple model (trees better in 99% of resamples)
+🧪 Live check, enters a Roblox chart within 7 days: predictions the bot actually made scored 0.74; their top 10% were promoted 23% of the time vs 7% overall (49,333 predictions).
+🧪 Live check, players up 50%+ within 7 days: predictions the bot actually made scored 0.86; their top 10% were promoted 48% of the time vs 9% overall (58,090 predictions).
 _Correlation from public data, not Roblox's actual model. The live check is the number to trust: it scores predictions made before the outcome existed._
 
-_16.3s_
+_15.3s_
 
 ## Explosion model
 
-examples: 672 · exploded: 23 · first noticed on a backfilled day (before the bot watched): 481 (17 exploded) vs live: 191 (6 exploded)
-first-noticed dates: 2026-08-08 → 2026-11-06 · by month: {"2026-08": [34, 1], "2026-09": [107, 6], "2026-10": [439, 13], "2026-11": [92, 3]}
-log10(peak after ÷ players the day after noticing): 0.0307 / 0.147 / 0.4 / 0.744 / 1.04
-status: {"examples": 672, "positives": 23, "trained": true, "day": "2026-11-28", "live_examples": 258, "live_positives": 6, "champion": "simple", "wf": {"folds": 4, "horizon": 21, "test_from": "2026-10-22", "lr": {"n": 258, "pos": 6, "auc": null}}, "honest": {"n": 258, "pos": 6, "auc": null}, "test_n": 258, "test_pos": 6, "test_top10_hit": null, "base_rate": 0.03422619047619048, "stable": ["players_d1", "growth_d1", "visits_d1", "late_climb", "late_missing", "age", "weekend", "crowd", "mech_hits"]}
+examples: 1025 · exploded: 31 · first noticed on a backfilled day (before the bot watched): 592 (20 exploded) vs live: 433 (11 exploded)
+first-noticed dates: 2026-08-08 → 2026-11-21 · by month: {"2026-08": [34, 1], "2026-09": [109, 6], "2026-10": [440, 13], "2026-11": [442, 11]}
+log10(peak after ÷ players the day after noticing): 0.0141 / 0.129 / 0.356 / 0.709 / 1.03
+status: {"examples": 1025, "positives": 31, "trained": true, "day": "2026-12-13", "live_examples": 608, "live_positives": 14, "champion": "simple", "wf": {"folds": 4, "horizon": 21, "test_from": "2026-10-22", "lr": {"n": 608, "pos": 14, "auc": 0.7392, "base": 0.023, "top": 0.0667, "top_n": 60, "lo": 0.6315, "hi": 0.8466}, "gbm": {"n": 608, "pos": 14, "auc": 0.6962, "base": 0.023, "top": 0.0667, "top_n": 60, "lo": 0.5922, "hi": 0.8269}, "p_trees_better": 0.3, "diff": -0.0314}, "honest": {"n": 608, "pos": 14, "auc": 0.7391774891774892, "base": 0.023026315789473683, "top": 0.06666666666666667, "top_n": 60, "lo": 0.6315456081081081, "hi": 0.8466101694915255}, "test_auc": 0.7391774891774892, "test_n": 608, "test_pos": 14, "test_top10_hit": 0.06666666666666667, "base_rate": 0.023026315789473683, "stable": ["players_d1", "growth_d1", "visits_d1", "late_climb", "age", "weekend", "crowd", "mech_hits"]}
 
 🧠 **Explosion model** (explode = 25.0K+ players within 21 days of first reaching 600)
-• Trained on 672 young games, 23 of which exploded (3%). Only 258 of them (6 explosions) were first noticed while the bot was watching — the rest come from downloaded history, which only contains games that survived, so the test below uses the watched ones only.
-• Honest test: too few explosions in the test window to score (6 of 258; needs 10+). Treat this model's picks as unproven.
-• **Not used yet**: its picks stay off the board and out of alerts until it passes that test.
-• Drivers that hold up when resampled: same-mechanic games that exploded in the month before (+), copies in the same mechanic in the 2 weeks before (−), players the day after (+), game age when noticed (−), growth from day 0 to day 1 (+), (no hourly data) (+)
+• Trained on 1025 young games, 31 of which exploded (3%). Only 608 of them (14 explosions) were first noticed while the bot was watching — the rest come from downloaded history, which only contains games that survived, so the test below uses the watched ones only.
+• Honest test: accuracy **0.74** (likely between 0.63 and 0.85) · 0.5 = coin flip · top 10% picks came true **7%** of the time vs 2% for all · 608 predictions, each made by a model trained only on outcomes already known at the time
+• ⚙️ Simple model kept: 0.74 vs 0.70 for boosted trees (trees better in 30% of resamples; they need 90%+ and a 0.01+ lead)
+• Drivers that hold up when resampled: same-mechanic games that exploded in the month before (+), players the day after (+), copies in the same mechanic in the 2 weeks before (−), growth from day 0 to day 1 (+), game age when noticed (−), still climbing late on day 1 (+)
 
 🎯 **Scorecard: how often signals were followed by an explosion**
-• 🆕 crossed 2K: **44/528** (8%) · 723 still in their 21-day window (32 already exploded)
-• abroad: **40/340** (12%) · 466 still in their 21-day window (32 already exploded)
-• 🚀 surge: **43/284** (15%) · 498 still in their 21-day window (34 already exploded)
-• 💥 breakout: **35/134** (26%) · 137 still in their 21-day window (26 already exploded)
-• 🧬 copy wave: **14/128** (11%) · 421 still in their 21-day window (27 already exploded)
-• model < 50%: **0/112** (0%) · 452 still in their 21-day window (6 already exploded)
-• 👀 early warning: **5/92** (5%) · 79 still in their 21-day window (4 already exploded)
-• chart: **30/58** (52%) · 76 still in their 21-day window (33 already exploded)
-• longterm: **3/45** (7%) · 43 still in their 21-day window (3 already exploded)
-• 🔥 heat: **6/14** (43%) · 24 still in their 21-day window (4 already exploded)
-• studio: **2/9** (22%) · 49 still in their 21-day window (1 already exploded)
-• 🎯 prediction: **0/8** (0%) · 1 still in their 21-day window (1 already exploded)
-• update: **4/7** (57%) · 1 still in their 21-day window (1 already exploded)
-• model ≥ 50%: **1/6** (17%) · 2 still in their 21-day window (1 already exploded)
+• 🆕 crossed 2K: **78/1101** (7%) · 601 still in their 21-day window (32 already exploded)
+• 🚀 surge: **78/685** (11%) · 419 still in their 21-day window (33 already exploded)
+• abroad: **70/681** (10%) · 413 still in their 21-day window (25 already exploded)
+• model < 50%: **7/460** (2%) · 320 still in their 21-day window (5 already exploded)
+• 🧬 copy wave: **40/454** (9%) · 372 still in their 21-day window (27 already exploded)
+• 💥 breakout: **62/247** (25%) · 81 still in their 21-day window (19 already exploded)
+• 👀 early warning: **10/159** (6%) · 45 still in their 21-day window (1 already exploded)
+• chart: **58/114** (51%) · 66 still in their 21-day window (33 already exploded)
+• longterm: **6/74** (8%) · 39 still in their 21-day window (2 already exploded)
+• studio: **2/48** (4%) · 33 still in their 21-day window (3 already exploded)
+• 🔥 heat: **11/33** (33%) · 14 still in their 21-day window (2 already exploded)
+• 🎯 prediction: **1/9** (11%) · 3 still in their 21-day window
+• update: **5/8** (62%) · 1 still in their 21-day window (1 already exploded)
+• model ≥ 50%: **2/8** (25%) · 4 still in their 21-day window
 _Only signals whose 21 days are up are scored, so early wins don't flatter the rate._
 
-_4.2s_
+_5.7s_
 
 ## Stickiness and lasting features
 
-games scored: 2477 · weights {"hold_rel": 0.555, "playtime": 0.2341, "session_min": 0.0775, "level_kept": 0.1333, "fav_conv": 0.0, "rev_per_ccu": 0.0} · per-signal rank correlation with players kept 4 weeks later: {"hold_rel": 0.358, "playtime": 0.151, "session_min": 0.05, "level_kept": 0.086, "fav_conv": -0.255, "rev_per_ccu": -0.027} · n 1588 · honest cross-check null
-description features: 290 long-term vs 1648 others · checked 16
-- leaderboards: lift 1.85 (1.24–2.75) · 138 games · reliable: True
-- pets / collecting: lift 1.38 (1.02–1.87) · 436 games · reliable: True
-- codes: lift 1.42 (0.99–2.04) · 248 games · reliable: False
-- PvP: lift 1.24 (0.72–2.13) · 109 games · reliable: False
-- base building / decorating: lift 0.99 (0.69–1.42) · 357 games · reliable: False
-- offline / idle earnings: lift 1.1 (0.65–1.85) · 135 games · reliable: False
-- group rewards: lift 0.89 (0.6–1.33) · 302 games · reliable: False
-- quests / missions: lift 1.01 (0.56–1.82) · 113 games · reliable: False
-- rebirth / prestige: lift 1.02 (0.55–1.92) · 98 games · reliable: False
-- roleplay: lift 0.95 (0.53–1.7) · 126 games · reliable: False
-- trading: lift 1.12 (0.52–2.38) · 60 games · reliable: False
-- limited events: lift 0.92 (0.52–1.63) · 137 games · reliable: False
+games scored: 2083 · weights {"hold_rel": 0.4954, "playtime": 0.1898, "session_min": 0.0633, "level_kept": 0.2515, "fav_conv": 0.0, "rev_per_ccu": 0.0} · per-signal rank correlation with players kept 4 weeks later: {"hold_rel": 0.321, "playtime": 0.123, "session_min": 0.041, "level_kept": 0.163, "fav_conv": -0.223, "rev_per_ccu": -0.069} · n 4751 · honest cross-check {"rho": 0.325, "n": 4157, "weeks": 3}
+description features: 284 long-term vs 1696 others · checked 16
+- leaderboards: lift 1.86 (1.26–2.75) · 156 games · reliable: True
+- pets / collecting: lift 1.56 (1.16–2.11) · 436 games · reliable: True
+- codes: lift 1.29 (0.88–1.88) · 253 games · reliable: False
+- PvP: lift 1.43 (0.87–2.34) · 120 games · reliable: False
+- trading: lift 1.48 (0.77–2.85) · 62 games · reliable: False
+- offline / idle earnings: lift 1.12 (0.65–1.91) · 132 games · reliable: False
+- limited events: lift 1.1 (0.65–1.85) · 141 games · reliable: False
+- base building / decorating: lift 0.94 (0.64–1.36) · 361 games · reliable: False
+- rebirth / prestige: lift 1.16 (0.63–2.13) · 97 games · reliable: False
+- group rewards: lift 0.88 (0.58–1.33) · 303 games · reliable: False
+- friend bonus: lift 1.12 (0.54–2.31) · 69 games · reliable: False
+- roleplay: lift 0.96 (0.53–1.71) · 131 games · reliable: False
 
-_2.6s_
+_2.8s_
 
 ## Money: top earners under 5K players
 
-games with earnings: 2,462 · $/player/month percentiles: 1.87 / 9.75 / 23.9 / 62.9 · flagged as suspect: 29
-- [❄️] Kukirin Life [Testing] — $327,480/month · 3763 players · $87/player · suspect: True
-- Bug Evolution [🦃] — $277,641/month · 3885 players · $71/player · suspect: True
-- +1 Spider Arm🕷️ — $270,954/month · 3233 players · $84/player · suspect: True
-- [🌎W13] +1 Anime Eyes — $243,740/month · 2550 players · $96/player · suspect: True
-- Realistic Ragdoll Engine 🩸 — $231,406/month · 3640 players · $64/player · suspect: True
-- 🧸 My Small Business — $213,584/month · 2616 players · $82/player · suspect: True
-- [🎄ROLEPLAY CITY] Build a REAL House — $201,282/month · 4933 players · $41/player · suspect: False
-- [🐉W5] +1 Sukuna Evolution — $187,355/month · 2435 players · $77/player · suspect: True
+games with earnings: 2,418 · $/player/month percentiles: 2.02 / 11 / 25.6 / 65.8 · flagged as suspect: 35
+- [🐟] Net a Fish! — $294,547/month · 3021 players · $97/player · suspect: True
+- [🐜] Ant Evolution — $227,222/month · 4266 players · $53/player · suspect: False
+- [🎄] +1 Venom Evolution — $220,551/month · 4438 players · $50/player · suspect: False
+- 🔥BATTLES🔥Stop The Tsunami! — $205,756/month · 3575 players · $58/player · suspect: False
+- Sweep The Moon 🌕 — $199,777/month · 4837 players · $41/player · suspect: False
+- Draw Your Cart! — $185,921/month · 4865 players · $38/player · suspect: False
+- [FNAF UPDATE] Be The Biggest Streame — $183,135/month · 2465 players · $74/player · suspect: True
+- Evermore High 🦢 — $176,196/month · 4049 players · $44/player · suspect: False
 
-_0.2s_
+_0.1s_
 
 ## Badge streaks
 
-games with badge data: 287 · with a 7-day streak badge: 16
-- Illegal Soccer: [7, 0.1369] · base: players who earn "First Tackle"
-- 7 Days Cat-Sitting: [10, 0.0006] · base: players who earn "Haunted House"
-- Save the Krusty Krab 🍔: [5, 0.0] · base: players who earn "Join the Krew"
-- Firefighting Sim 🚒: [7, 0.0312] · base: players who earn "First Alarm"
-- Punch Out Of Prison: [7, 0.0019] · base: new players
-- Draw an aquarium: [7, 0.0] · base: players who earn "My First Fish"
-- Untitled Symbiote Suit Game [VENOM]: [7, 0.0] · base: players who earn "Bonded"
-- Clean The Bugs 🐜: [7, 0.0005] · base: new players
-- [XMAS🎄] Sleepover (Story) 🤫: [7, 0.0002] · base: new players
-- 🤡 Class Clowns: [7, 0.0001] · base: new players
-- Ragdoll Craft Sandbox: [7, 0.0056] · base: new players
-- ⚡ +1 Heart Per Kill: [7, 0.0062] · base: new players
-- Fake Sick!: [10, 0.0535] · base: players who earn "First Day Off"
-- The Block: [5, 0.0] · base: players who earn "Best Audience Award"
-- [⭐UPD] My KPOP Shop!: [7, 0.0005] · base: players who earn "First Sale"
+games with badge data: 96 · with a 7-day streak badge: 5
+- Illegal Soccer: [7, 0.1379] · base: players who earn "First Tackle"
+- Clean The Ballpit! : [5, 0.0142] · base: new players
+- Fake Sick!: [10, 0.0455] · base: players who earn "First Day Off"
+- [UPD🚁] Lifeguard Sim🌊: [5, 0.0335] · base: players who earn "First rescue"
+- [🎄UPD] Chop a Tree and Grow an Egg: [7, 0.0214] · base: players who earn "Timber!"
 
 _0.0s_
 
 ## Model check as the bot would now print it
 
-_Model check · 2026-11-28_
+_Model check · 2026-12-13_
 
 **🧠 Algorithm mirror**
 🧠 **Algorithm mirror: what Roblox is rewarding right now**
 _Learned from which games Roblox promoted (chart entries, 50%+ growth) in the following week, after allowing for size, momentum and age. Only signals that keep their direction when the model is refitted on resampled games are listed as findings._
-🟥🟥 favourite rate (-0.18)
-🟥🟥🟥🟥 revenue per player (-0.29) — fast-growing games are full of new players who haven't paid yet, so this mostly means "is growing", not that Roblox punishes monetisation
-▫️ Unclear this week (direction flips when resampled, or measured for too few games): session length, new players reaching the next badge, sessions per player per day, like ratio, weekday hold vs a typical game, playtime per player per day
-• Model for *enters a Roblox chart within 7 days* (3,955 game-days): Honest test: accuracy **0.80** (likely between 0.76 and 0.85) · 0.5 = coin flip · top 10% picks came true **19%** of the time vs 4% for all · 2,103 predictions, each made by a model trained only on outcomes already known at the time
-  ⚙️ Using **boosted trees**: 0.80 vs 0.69 for the simple model (trees better in 100% of resamples)
-• Model for *players up 50%+ within 7 days* (4,631 game-days): Honest test: accuracy **0.85** (likely between 0.82 and 0.87) · 0.5 = coin flip · top 10% picks came true **50%** of the time vs 10% for all · 2,479 predictions, each made by a model trained only on outcomes already known at the time
-  ⚙️ Simple model kept: 0.85 vs 0.86 for boosted trees (trees better in 88% of resamples; they need 90%+ and a 0.01+ lead)
-🧪 Live check, enters a Roblox chart within 7 days: predictions the bot actually made scored 0.68; their top 10% were promoted 18% of the time vs 7% overall (57,301 predictions).
-🧪 Live check, players up 50%+ within 7 days: predictions the bot actually made scored 0.81; their top 10% were promoted 39% of the time vs 8% overall (66,473 predictions).
+🟥🟥🟥🟥 favourite rate (-0.28)
+▫️ Unclear this week (direction flips when resampled, or measured for too few games): session length, playtime per player per day, weekday hold vs a typical game, like ratio, new players reaching the next badge, sessions per player per day, revenue per player
+• Model for *enters a Roblox chart within 7 days* (3,761 game-days): Honest test: accuracy **0.85** (likely between 0.82 and 0.89) · 0.5 = coin flip · top 10% picks came true **28%** of the time vs 6% for all · 1,949 predictions, each made by a model trained only on outcomes already known at the time
+  ⚙️ Using **boosted trees**: 0.85 vs 0.74 for the simple model (trees better in 100% of resamples)
+• Model for *players up 50%+ within 7 days* (4,640 game-days): Honest test: accuracy **0.91** (likely between 0.89 and 0.92) · 0.5 = coin flip · top 10% picks came true **68%** of the time vs 12% for all · 2,498 predictions, each made by a model trained only on outcomes already known at the time
+  ⚙️ Using **boosted trees**: 0.91 vs 0.89 for the simple model (trees better in 99% of resamples)
+🧪 Live check, enters a Roblox chart within 7 days: predictions the bot actually made scored 0.74; their top 10% were promoted 23% of the time vs 7% overall (49,333 predictions).
+🧪 Live check, players up 50%+ within 7 days: predictions the bot actually made scored 0.86; their top 10% were promoted 48% of the time vs 9% overall (58,090 predictions).
 _Correlation from public data, not Roblox's actual model. The live check is the number to trust: it scores predictions made before the outcome existed._
 
 **⭐ Trend Score**
-🚀 **Trend Score** — chance a young game at least doubles and passes 5,000 players within 2 weeks · now using: **starting formula, calibrated**
-• Starting formula vs real outcomes: accuracy **0.78** (likely 0.76–0.81) · its top 10% took off 23% of the time vs 7.3% for all · 12,120 snapshots over 20 days
-• Learned model: not trained yet — needs 2000+ outcomes with 60+ take-offs over 21+ days (has 12120 / 888 over 20 days)
-• Scores as shown at the time: 50+: 23% took off (986) · 25–49: 22% took off (953) · 10–24: 13% took off (1378) · under 10: 3% took off (8803)
+🚀 **Trend Score** — chance a young game at least doubles and passes 5,000 players within 2 weeks · now using: **learned**
+• Starting formula vs real outcomes: accuracy **0.77** (likely 0.76–0.79) · its top 10% took off 24% of the time vs 7.7% for all · 22,037 snapshots over 35 days
+• Learned model — Honest test: accuracy **0.81** (likely between 0.78 and 0.84) · 0.5 = coin flip · top 10% picks came true **30%** of the time vs 8% for all · 10,604 predictions, each made by a model trained only on outcomes already known at the time
+  ⚙️ Simple model kept: 0.81 vs 0.81 for boosted trees (trees better in 42% of resamples; they need 90%+ and a 0.01+ lead)
+• Scores as shown at the time: 50+: 23% took off (1047) · 25–49: 24% took off (1366) · 10–24: 15% took off (2934) · under 10: 4% took off (16690)
 
 **💥 Explosion model + alert scorecard**
 🧠 **Explosion model** (explode = 25.0K+ players within 21 days of first reaching 600)
-• Trained on 672 young games, 23 of which exploded (3%). Only 258 of them (6 explosions) were first noticed while the bot was watching — the rest come from downloaded history, which only contains games that survived, so the test below uses the watched ones only.
-• Honest test: too few explosions in the test window to score (6 of 258; needs 10+). Treat this model's picks as unproven.
-• **Not used yet**: its picks stay off the board and out of alerts until it passes that test.
-• Drivers that hold up when resampled: same-mechanic games that exploded in the month before (+), copies in the same mechanic in the 2 weeks before (−), players the day after (+), game age when noticed (−), growth from day 0 to day 1 (+), (no hourly data) (+)
+• Trained on 1025 young games, 31 of which exploded (3%). Only 608 of them (14 explosions) were first noticed while the bot was watching — the rest come from downloaded history, which only contains games that survived, so the test below uses the watched ones only.
+• Honest test: accuracy **0.74** (likely between 0.63 and 0.85) · 0.5 = coin flip · top 10% picks came true **7%** of the time vs 2% for all · 608 predictions, each made by a model trained only on outcomes already known at the time
+• ⚙️ Simple model kept: 0.74 vs 0.70 for boosted trees (trees better in 30% of resamples; they need 90%+ and a 0.01+ lead)
+• Drivers that hold up when resampled: same-mechanic games that exploded in the month before (+), players the day after (+), copies in the same mechanic in the 2 weeks before (−), growth from day 0 to day 1 (+), game age when noticed (−), still climbing late on day 1 (+)
 
 🎯 **Scorecard: how often signals were followed by an explosion**
-• 🆕 crossed 2K: **44/528** (8%) · 723 still in their 21-day window (32 already exploded)
-• abroad: **40/340** (12%) · 466 still in their 21-day window (32 already exploded)
-• 🚀 surge: **43/284** (15%) · 498 still in their 21-day window (34 already exploded)
-• 💥 breakout: **35/134** (26%) · 137 still in their 21-day window (26 already exploded)
-• 🧬 copy wave: **14/128** (11%) · 421 still in their 21-day window (27 already exploded)
-• model < 50%: **0/112** (0%) · 452 still in their 21-day window (6 already exploded)
-• 👀 early warning: **5/92** (5%) · 79 still in their 21-day window (4 already exploded)
-• chart: **30/58** (52%) · 76 still in their 21-day window (33 already exploded)
-• longterm: **3/45** (7%) · 43 still in their 21-day window (3 already exploded)
-• 🔥 heat: **6/14** (43%) · 24 still in their 21-day window (4 already exploded)
-• studio: **2/9** (22%) · 49 still in their 21-day window (1 already exploded)
-• 🎯 prediction: **0/8** (0%) · 1 still in their 21-day window (1 already exploded)
-• update: **4/7** (57%) · 1 still in their 21-day window (1 already exploded)
-• model ≥ 50%: **1/6** (17%) · 2 still in their 21-day window (1 already exploded)
+• 🆕 crossed 2K: **78/1101** (7%) · 601 still in their 21-day window (32 already exploded)
+• 🚀 surge: **78/685** (11%) · 419 still in their 21-day window (33 already exploded)
+• abroad: **70/681** (10%) · 413 still in their 21-day window (25 already exploded)
+• model < 50%: **7/460** (2%) · 320 still in their 21-day window (5 already exploded)
+• 🧬 copy wave: **40/454** (9%) · 372 still in their 21-day window (27 already exploded)
+• 💥 breakout: **62/247** (25%) · 81 still in their 21-day window (19 already exploded)
+• 👀 early warning: **10/159** (6%) · 45 still in their 21-day window (1 already exploded)
+• chart: **58/114** (51%) · 66 still in their 21-day window (33 already exploded)
+• longterm: **6/74** (8%) · 39 still in their 21-day window (2 already exploded)
+• studio: **2/48** (4%) · 33 still in their 21-day window (3 already exploded)
+• 🔥 heat: **11/33** (33%) · 14 still in their 21-day window (2 already exploded)
+• 🎯 prediction: **1/9** (11%) · 3 still in their 21-day window
+• update: **5/8** (62%) · 1 still in their 21-day window (1 already exploded)
+• model ≥ 50%: **2/8** (25%) · 4 still in their 21-day window
 _Only signals whose 21 days are up are scored, so early wins don't flatter the rate._
 
 **🌱 Theme model**
 🌱 **Theme model** (a small theme "breaks out" when, after 21+ calm days, 3+ of its games under 45 days old pass 2.0K players within 21 days; established themes with more than 2 hits aren't candidates)
-• Trained on 5,032 calm theme-days from 1,492 themes; 124 (2.5%) were followed by a breakout.
+• Trained on 12,857 calm theme-days from 2,153 themes; 255 (2.0%) were followed by a breakout.
 • Honest test: not possible yet — it needs enough history to train only on outcomes that were already known (21-day outcomes).
-• Biggest drivers: number of games (+), theme growth over 7 days (+), players across the theme (+), new games this week vs last week (−), YouTube Shorts mentions (+)
+• Biggest drivers: number of games (+), players across the theme (+), theme growth over 7 days (+), new games this week vs last week (−), Roblox YouTube mentions rising (−)
 
 🔬 **Which indicators actually work** (0 theme breakouts tracked so far)
-• Too few firings to judge (under 8): 📊 in the algorithm charts (0/1)
-• No finished firings yet: 🧬 copy burst, 🐣 tiny-game burst, 🏢 3+ studios at once, ✏️ games renaming to it, 📈 theme doubled in a week, 📺 Roblox YouTube buzz, 🎮 rising on Steam, 📚 Wikipedia spike, 🔥 YouTube trending, 🟣 Twitch top games, 🗓️ in season, 🔮 upcoming release/event, 🎬 YouTube Shorts buzz
+• No finished firings yet: 🧬 copy burst, 🐣 tiny-game burst, 🏢 3+ studios at once, ✏️ games renaming to it, 📈 theme doubled in a week, 📊 in the algorithm charts, 📺 Roblox YouTube buzz, 🎮 rising on Steam, 📚 Wikipedia spike, 🔥 YouTube trending, 🟣 Twitch top games, 🗓️ in season, 🔮 upcoming release/event, 🎬 YouTube Shorts buzz
 
 **📈 Forecasts**
-📈 Peak forecasts (made on day 5): typically off by **153%**; 44% within 2× of the real peak (197 games — only rises the bot watched from their start are checked)
+📈 Peak forecasts (made on day 5): typically off by **151%**; 45% within 2× of the real peak (403 games — only rises the bot watched from their start are checked)
    ↳ not proven enough to quote numbers (needs 30+ games with 60% within 2×): the bot says "big rise ahead / more growth / near its peak" instead
-🧭 Breakout-start signal: followed by 2× players within 2 weeks **8%** of the time vs 13% for any young game (122 firings) · **alerts paused** until it beats that by 1.3× over 20+ firings
-⏳ A typical hit keeps half its peak players for **8 days** (1632 games that peaked while the bot was watching; 1145 have dropped below half so far)
-By weekday hold in the weeks BEFORE the peak: average weekday hold **13d** (215) · holds weekday players well **11d** (275) · holds them poorly **5d** (73)
-By mechanic: Battles / army **9d** (68) · Roleplay / life **8d** (65) · Vehicles / riding **8d** (54) · Sports **8d** (39)
-By genre: Social **31d** (27) · Action **10d** (126) · Shooter **10d** (57) · Party & Casual **9d** (78)
+🧭 Breakout-start signal: followed by 2× players within 2 weeks **9%** of the time vs 14% for any young game (145 firings) · **alerts paused** until it beats that by 1.3× over 20+ firings
+⏳ A typical hit keeps half its peak players for **7 days** (2432 games that peaked while the bot was watching; 1904 have dropped below half so far)
+By weekday hold in the weeks BEFORE the peak: average weekday hold **11d** (343) · holds weekday players well **9d** (430) · holds them poorly **4d** (92)
+By mechanic: Battles / army **8d** (94) · Sports **8d** (57) · Fashion / makeup **8d** (13) · Roleplay / life **7d** (98)
+By genre: Social **28d** (36) · Action **9d** (198) · Obby & Platformer **9d** (156) · RPG **9d** (71)
 
 **📏 Stickiness weights**
-weekday hold 56% · playtime per player 23% · players kept vs best week 13% · session length 8% — learned from 1,588 game-weeks
+weekday hold 50% · players kept vs best week 25% · playtime per player 19% · session length 6% — learned from 4,751 game-weeks
 
-📥 Past histories downloaded: **5,284** games (5,692 tried)
+📥 Past histories downloaded: **6,032** games (6,538 tried)
 
-_7.1s_
+_7.3s_
