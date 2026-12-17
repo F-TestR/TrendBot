@@ -424,7 +424,7 @@ def walk_forward(examples, names, lr_kw, horizon=0, want_gbm=True, folds=None, t
     return {"oof": oof, "folds": len(fs), "horizon": horizon}
 
 
-def attach_champion(model, examples, names, status, horizon=0, test_from=None, **lr_kw):
+def attach_champion(model, examples, names, status, horizon=0, test_from=None, keep=None, allow_trees=True, **lr_kw):
     """The honest check and the champion/challenger choice, in one place for every model.
 
     Runs the purged walk-forward test, stores the champion's honest numbers in status['honest'] (and the
@@ -436,7 +436,7 @@ def attach_champion(model, examples, names, status, horizon=0, test_from=None, *
         status.pop(k, None)
     status["champion"] = "simple"
     model.pop("gbm", None)
-    want_gbm = n >= C.GBM_MIN_EXAMPLES and pos >= C.GBM_MIN_POSITIVES and pos < n
+    want_gbm = allow_trees and n >= C.GBM_MIN_EXAMPLES and pos >= C.GBM_MIN_POSITIVES and pos < n
     try:
         wf = walk_forward(examples, names, lr_kw, horizon, want_gbm, test_from=test_from)
     except Exception as e:
@@ -460,6 +460,9 @@ def attach_champion(model, examples, names, status, horizon=0, test_from=None, *
             status["champion"] = "boosted trees"
             best, kind = gb, "gbm"
     model["oof"] = [(o[0], o[1]) for o in wf["oof"][kind][-3000:]]
+    if keep is not None:                  # the caller wants every honest prediction (score, y, group), in time order
+        keep["oof"] = wf["oof"][kind]
+        keep["folds"] = wf["folds"]
     if best and best.get("auc") is not None:
         status["honest"] = best
         status["test_auc"] = best["auc"]
@@ -583,6 +586,146 @@ def predictions(db, today):
                    (today, e["uid"], p, e["players"], W.meta_get(db, "model_status", {}).get("day")))
     out.sort(key=lambda x: -x[0])
     return out
+
+
+# ------------------------------------------------------------ calibration ---
+#
+# A model's raw output ranks games but isn't yet a chance: "0.4" might really mean 20%, and a fit can flatten out
+# so that 50+ and 25-49 come true equally often. Calibration maps raw outputs to what actually happened.
+# Three candidate mappings are fitted on the OLDER honest predictions and judged on the NEWER ones, so the choice is
+# itself tested on predictions it never saw; the winner is then refitted on all of them.
+
+CAL_BANDS = [(0.5, 1.01, "50%+"), (0.25, 0.5, "25–49%"), (0.10, 0.25, "10–24%"), (0.0, 0.10, "under 10%")]
+
+
+def _logit(p):
+    p = min(max(p, 1e-6), 1 - 1e-6)
+    return math.log(p / (1 - p))
+
+
+def fit_platt(scores, labels, iters=3000, lr=0.1):
+    """p = sigmoid(a * logit(score) + b): a smooth S-shaped correction (2 numbers)."""
+    np = _np()
+    z = [_logit(p) for p in scores]
+    if np is not None:
+        Z, Y = np.asarray(z, dtype=float), np.asarray(labels, dtype=float)
+        a, b = 1.0, 0.0
+        for _ in range(iters):
+            e = 1 / (1 + np.exp(-(a * Z + b))) - Y
+            a -= lr * float((e * Z).mean())
+            b -= lr * float(e.mean())
+        return {"a": a, "b": b}
+    a, b, n = 1.0, 0.0, len(z)
+    for _ in range(iters // 3):
+        ga = gb = 0.0
+        for zi, y in zip(z, labels):
+            e = _sigmoid(a * zi + b) - y
+            ga += e * zi
+            gb += e
+        a, b = a - lr * ga / n, b - lr * gb / n
+    return {"a": a, "b": b}
+
+
+def fit_isotonic(scores, labels, min_block=None):
+    """A free-form but never-decreasing correction (pool adjacent violators), with blocks of at least `min_block`
+    predictions so it can't chase noise, read off by straight lines between block centres."""
+    pts = sorted(zip(scores, labels))
+    n = len(pts)
+    min_block = min_block or max(30, n // 40)
+    blocks = []                           # [sum_x, sum_y, count]
+    for x, y in pts:
+        blocks.append([x, y, 1])
+        while len(blocks) > 1 and blocks[-2][1] / blocks[-2][2] >= blocks[-1][1] / blocks[-1][2]:
+            b = blocks.pop()
+            for i in range(3):
+                blocks[-1][i] += b[i]
+    merged = []                           # pool small neighbours (pooling neighbours keeps it never-decreasing)
+    for b in blocks:
+        if merged and merged[-1][2] < min_block:
+            for i in range(3):
+                merged[-1][i] += b[i]
+        else:
+            merged.append(list(b))
+    if len(merged) > 1 and merged[-1][2] < min_block:
+        last = merged.pop()
+        for i in range(3):
+            merged[-1][i] += last[i]
+    return {"iso_pts": [[b[0] / b[2], b[1] / b[2]] for b in merged]}
+
+
+def apply_cal(cal, p):
+    """Raw output -> calibrated chance (kept between 1% and 97%: nothing here is ever certain)."""
+    if cal is None or (isinstance(cal, dict) and cal.get("none")):
+        q = p
+    elif isinstance(cal, dict) and "iso_pts" in cal:
+        pts = cal["iso_pts"]
+        if p <= pts[0][0]:
+            q = pts[0][1]
+        elif p >= pts[-1][0]:
+            q = pts[-1][1]
+        else:
+            q = pts[-1][1]
+            for (x0, y0), (x1, y1) in zip(pts, pts[1:]):
+                if x0 <= p <= x1:
+                    q = y0 if x1 == x0 else y0 + (y1 - y0) * (p - x0) / (x1 - x0)
+                    break
+    elif isinstance(cal, dict) and "a" in cal:
+        q = _sigmoid(cal["a"] * _logit(p) + cal["b"])
+    else:                                 # older step format [(upper_bound, value)]
+        q = cal[-1][1]
+        for ub, v in cal:
+            if p <= ub:
+                q = v
+                break
+    return max(0.01, min(0.97, q))
+
+
+def _logloss(pairs):
+    return -sum(y * math.log(min(max(q, 0.005), 0.995)) + (1 - y) * math.log(1 - min(max(q, 0.005), 0.995))
+                for q, y in pairs) / max(1, len(pairs))
+
+
+def bands_of(pairs):
+    """[(band, predicted on average, what happened, count)] for (chance, y) pairs."""
+    out = []
+    for lo, hi, name in CAL_BANDS:
+        b = [(q, y) for q, y in pairs if lo <= q < hi]
+        if b:
+            out.append((name, sum(q for q, _ in b) / len(b), sum(y for _, y in b) / len(b), len(b)))
+    return out
+
+
+def choose_calibration(pairs, min_n=300, min_pos=20):
+    """pairs: honest (raw score, y) in time order. Returns (cal, check):
+    cal = the winning mapping refitted on everything; check = what each candidate scored on the newer predictions,
+    and the winner's predicted-vs-happened table on them."""
+    n, pos = len(pairs), sum(y for _, y in pairs)
+    if n < min_n or pos < min_pos or pos == n:
+        return (fit_platt([p for p, _ in pairs], [y for _, y in pairs]) if n >= 50 and 0 < pos < n else None,
+                {"why": f"too few honest predictions to compare corrections ({n}, {pos} positive)"})
+    k = int(n * 0.6)
+    old, new = pairs[:k], pairs[k:]
+    if not (0 < sum(y for _, y in old) < len(old)):
+        return fit_platt([p for p, _ in pairs], [y for _, y in pairs]), {"why": "older half has one outcome only"}
+    fits = {"none": {"none": True},
+            "S-curve": fit_platt([p for p, _ in old], [y for _, y in old]),
+            "stepwise": fit_isotonic([p for p, _ in old], [y for _, y in old])}
+    loss = {m: _logloss([(apply_cal(c, p), y) for p, y in new]) for m, c in fits.items()}
+    best = min(loss, key=loss.get)
+    check = {"method": best, "loss": {m: round(v, 4) for m, v in loss.items()}, "n_test": len(new),
+             "bands": [[b, round(pq, 4), round(hy, 4), c] for b, pq, hy, c in bands_of([(apply_cal(fits[best], p), y) for p, y in new])]}
+    allp, ally = [p for p, _ in pairs], [y for _, y in pairs]
+    cal = {"none": True} if best == "none" else fit_platt(allp, ally) if best == "S-curve" else fit_isotonic(allp, ally)
+    return cal, check
+
+
+def calibration_line(check, what="came true"):
+    """One plain line: what the corrected chances said vs what happened, on predictions the correction never saw."""
+    if not check or not check.get("bands"):
+        return None
+    parts = [f"said {pq * 100:.0f}% → {hy * 100:.0f}% {what} ({c:,})" for b, pq, hy, c in check["bands"]]
+    return (f"Calibration check on {check['n_test']:,} newer predictions (correction: {check['method']}): "
+            + " · ".join(parts))
 
 
 # ------------------------------------------------------------ scorecard ---

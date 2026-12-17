@@ -385,6 +385,15 @@ def report(db, state, today, fmt):
         o += [""] + L.report_lines(db, today, fmt)
     section(out, "Explosion model", explosion)
 
+    # --------------------------------------------------------- combined chance
+    def combo(o):
+        import combined as CB
+        st = CB.train(db, today)
+        o.append(f"status: {json.dumps({k: v for k, v in st.items() if k not in ('pairs', 'weights')}, default=str)[:1500]}")
+        o.append(f"weights: {json.dumps(st.get('weights'))}")
+        o += [""] + CB.report_lines(db, today)
+    section(out, "Combined alert chance", combo)
+
     # --------------------------------------------------------------- stickiness
     def stick(o):
         n = E.update(db, state, today)

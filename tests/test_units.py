@@ -215,6 +215,43 @@ W._release, W.DB_PATH = real_release, keep_path
 for k in ("GITHUB_REPOSITORY", "GITHUB_TOKEN"):
     os.environ.pop(k, None)
 
+# ---- combined alert chance: learns that two signals together matter, and beats the old rule honestly ----------------
+import combined as CB  # noqa: E402
+cdb_path = os.path.join(TMP, "combo.db")
+W.DB_PATH, keep_db = cdb_path, W.DB_PATH
+cdb = W.connect()
+rng = random.Random(5)
+start = datetime(2026, 9, 1)
+rows_a, rows_d = [], []
+for g in range(2600):
+    day = start + timedelta(days=rng.randrange(70))
+    kinds = set(rng.sample(["new", "surge", "abroad", "copy", "chart", "early"], rng.choice([1, 1, 2, 2, 3])))
+    # truth: "surge" alone and "abroad" alone mean little, together a lot; chart is good on its own
+    p = 0.03 + (0.45 if {"surge", "abroad"} <= kinds else 0) + (0.25 if "chart" in kinds else 0)
+    hit = rng.random() < p
+    d = day.strftime("%Y-%m-%d")
+    for k in kinds:
+        rows_a.append((day.isoformat(), d, f"g{g}", k, 3000, None))
+    rows_d.append((f"g{g}", (day + timedelta(days=5)).strftime("%Y-%m-%d"), 30000 if hit else 4000))
+cdb.executemany("INSERT INTO alerts(ts, day, uid, kind, players, score) VALUES(?,?,?,?,?,?)", rows_a)
+cdb.executemany("INSERT INTO daily(uid, day, peak) VALUES(?,?,?)", rows_d)
+cdb.commit()
+cst = CB.train(cdb, "2026-12-15")
+h, old = cst.get("honest") or {}, cst.get("old_rule") or {}
+check("combined: trained and tested honestly", cst.get("trained") and h.get("auc") is not None, json.dumps(cst, default=str)[:300])
+check("combined: beats the old independent-signals rule on the same predictions",
+      bool(h.get("auc") and old.get("auc") and h["auc"] > old["auc"] and cst.get("trusted")),
+      f"learned {h.get('auc')} vs old {old.get('auc')}, p_better {cst.get('p_better')}")
+cm, _ = CB.load(cdb)
+both = CB.chance(cdb, cm, "zz", ["surge", "abroad"], 3000, None, "2026-12-15") if cm else 0
+one = CB.chance(cdb, cm, "zz", ["surge"], 3000, None, "2026-12-15") if cm else 0
+check("combined: surge + abroad together scores far above surge alone", both > 0.3 and one < 0.15, f"{both:.2f} vs {one:.2f}")
+chk = cst.get("cal") or {}
+check("combined: its chances are calibrated on predictions the correction never saw",
+      bool(chk.get("bands")) and all(abs(pq - hy) < 0.12 for _, pq, hy, c in chk["bands"] if c >= 100), str(chk.get("bands")))
+cdb.close()
+W.DB_PATH = keep_db
+
 print()
 if fails:
     print(f"FAILED: {len(fails)} check(s): " + "; ".join(fails))

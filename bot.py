@@ -34,6 +34,7 @@ import urllib.request
 from datetime import datetime, timedelta, timezone
 
 import charts
+import combined as CB
 import config as C
 import net as NET
 import effects as EF
@@ -1031,6 +1032,16 @@ def run_once(dry_run=False, force_digest=False, force_weekly=False):
                 traceback.print_exc()
                 print(f"trend score failed: {e}", file=sys.stderr)
             try:
+                cst = CB.train(db, today)
+                db.commit()
+                print(f"combined chance: {cst.get('examples')} game-days / {cst.get('positives')} explosions, "
+                      f"test {(cst.get('honest') or {}).get('auc')}, old rule {(cst.get('old_rule') or {}).get('auc')}, "
+                      f"trusted={cst.get('trusted')}")
+            except Exception as e:
+                import traceback
+                traceback.print_exc()
+                print(f"combined chance failed: {e}", file=sys.stderr)
+            try:
                 pst = P.train(db, today)
                 print("algorithm mirror: " + ", ".join(
                     f"{k} {(pst.get(k) or {}).get('examples')} ex / {(pst.get(k) or {}).get('positives')} promoted, "
@@ -1072,7 +1083,14 @@ def run_once(dry_run=False, force_digest=False, force_weekly=False):
     found = len(alerts)
     if alerts and C.MERGE_ALERTS:
         alerts = merge_alerts(alerts, state)
-    alerts = apply_budget(alerts, state, today, t, kind_precision(db, state, today))
+    combo = None
+    try:
+        cm, cst = CB.load(db)
+        if cm:
+            combo = {"db": db, "model": cm, "today": today, "base": (cst.get("honest") or {}).get("base")}
+    except Exception as e:
+        print(f"combined chance unavailable: {e}", file=sys.stderr)
+    alerts = apply_budget(alerts, state, today, t, kind_precision(db, state, today), combo)
     if alerts:
         header = f"**Trend alert** · {t.strftime('%a %d %b %H:%M')} UTC"
         icons = S.game_icons([a["gid"] for a in alerts if a.get("gid")]) if (C.RICH_CARDS and not dry_run) else {}
@@ -1664,9 +1682,7 @@ def board_csv(rows):
 # How often each kind of alert has been followed by an explosion. These are starting guesses from the bot's first
 # 18 days (chart entries were followed by one about 4 times in 10, "crossed 2K" about 1 in 20, which is the base rate);
 # each is replaced, alert type by alert type, by the scorecard's own measured rate as alerts mature.
-KIND_PRIOR = {"predict": 0.35, "chart": 0.35, "trend": 0.30, "heat": 0.25, "studio": 0.20, "cp": 0.20, "theme": 0.20,
-              "breakout": 0.18, "bridge": 0.15, "future": 0.15, "longterm": 0.12, "surge": 0.10, "abroad": 0.09,
-              "copy": 0.08, "new": 0.055, "update": 0.05, "early": 0.04}
+KIND_PRIOR = CB.KIND_PRIOR   # starting guesses per alert type (kept in combined.py with the rule they feed)
 
 
 def kind_precision(db, state, today):
@@ -1688,9 +1704,22 @@ def kind_precision(db, state, today):
     return state["kind_prec"]["p"]
 
 
-def priority(a, state, prec):
-    """One number per alert card, higher = more worth a slot: how often its kind(s) of alert have been right,
-    adjusted by the game's own Trend Score."""
+def priority(a, state, prec, combo=None):
+    """One number per alert card, higher = more worth a slot.
+
+    Once the learned combined chance has passed its test (combined.py), a game's card is ranked by that: the chance it
+    reaches 25K players within 3 weeks given every alert that fired for it, and its Trend Score. Before that, and for
+    alerts about themes or events rather than one game: how often its kind(s) of alert have been right, adjusted by
+    the game's own Trend Score."""
+    if combo and combo.get("model") and a.get("gid") and a["kind"] in GAME_KINDS:
+        try:
+            ts = (state.get("ts") or {}).get(a["gid"])
+            p = CB.chance(combo["db"], combo["model"], a["gid"], a.get("kinds") or [a["kind"]],
+                          S.players_now(state, a["gid"]), ts, combo["today"])
+            a["chance"] = round(p, 4)
+            return p
+        except Exception as e:
+            print(f"combined chance failed for {a.get('gid')}: {e}", file=sys.stderr)
     miss = 1.0
     for k in a.get("kinds") or [a["kind"]]:
         miss *= 1 - prec.get(k, 0.05)
@@ -1703,7 +1732,7 @@ def priority(a, state, prec):
     return (p + ts / 100.0) / 2          # a calibrated score is a chance in its own right
 
 
-def apply_budget(alerts, state, today, t, prec):
+def apply_budget(alerts, state, today, t, prec, combo=None):
     """Keep #alerts readable: at most ALERT_DAILY_BUDGET cards a day, and make them the day's best.
 
     The old rule handed out the day's cards in the order alerts happened to fire from midnight UTC, so by mid-morning
@@ -1723,7 +1752,7 @@ def apply_budget(alerts, state, today, t, prec):
     used = count.get(today, 0)
     old_cut = day_str(t - timedelta(days=3))
     for a in alerts:
-        a["prio"] = round(priority(a, state, prec), 4)
+        a["prio"] = round(priority(a, state, prec, combo), 4)
         a["queued"] = t.isoformat()
 
     # what's waiting from earlier runs (a fresh alert about the same thing replaces the waiting one)
@@ -1797,6 +1826,13 @@ def apply_budget(alerts, state, today, t, prec):
         print(f"alert budget: {len(must) + len(send)} card(s) out now ({len(must)} ping/watchlist), {len(held)} waiting, "
               f"{count[today]}/{C.ALERT_DAILY_BUDGET} used today"
               + (f", bar {bar:.2f}" if bar is not None else ", no bar yet (first day)"))
+    if combo and combo.get("model"):
+        base = combo.get("base")
+        for a in must + send:
+            if a.get("chance") is not None and not any(f[0].startswith("Chance") for f in a.get("fields") or []):
+                a.setdefault("fields", []).append(
+                    ("Chance of 25K+ in 3 weeks", f"**{a['chance'] * 100:.0f}%**"
+                     + (f" (typical alert: {base * 100:.0f}%)" if base else "")))
     return must + send
 
 

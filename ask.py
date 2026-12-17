@@ -453,6 +453,7 @@ def themes_answer(db, state, words, ctx):
 
 def models_lines(db, state, today, fmt):
     """Every model's track record in one place: which algorithm won its walk-forward test, accuracy, scorecard."""
+    import combined as CB
     import engage as E
     import forecast as FC
     import learn as L
@@ -464,6 +465,7 @@ def models_lines(db, state, today, fmt):
     for title, fn in (("🧠 Algorithm mirror", lambda: P.report_lines(db, today)),
                       ("⭐ Trend Score", lambda: TS.weekly_lines(db, state, today)),
                       ("💥 Explosion model + alert scorecard", lambda: L.report_lines(db, today, fmt)),
+                      ("🧮 Combined alert chance", lambda: CB.report_lines(db, today)),
                       ("🌱 Theme model", lambda: T.report_lines(db, today, fmt)),
                       ("📈 Forecasts", lambda: FC.weekly_lines(state, fmt))):
         try:

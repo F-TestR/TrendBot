@@ -407,6 +407,9 @@ BOARD_PLAYTIME_HEADLINE = 30     # minutes/player/day needed for the playtime he
 
 # A model's % is only shown (and only triggers alerts) once it scores at least this on data it never saw (0.5 = coin flip)
 MODEL_TRUST_AUC = 0.6
+COMBO_MIN_EXAMPLES = 1000         # combined alert chance: finished game-days needed before it is trained...
+COMBO_MIN_POSITIVES = 40          # ...with this many explosions among them
+COMBO_MIN_PAIR = 50               # ...and a pair of alert types needs this many game-days together to get its own weight
 
 # =====================================================================
 # Roblox direct (free, no key): Roblox's own home-page sorts, Roblox search, and live numbers

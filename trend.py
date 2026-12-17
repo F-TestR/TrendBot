@@ -47,6 +47,7 @@ PRIOR = {"growth": 0.9, "accel": 1.2, "headroom": 0.5, "promo": 2.0, "breakout":
 PRIOR_BIAS = -3.4
 
 
+CAL_VERSION = 2   # 2 = correction chosen between none / S-curve / stepwise on newer honest predictions
 RULE = 2    # 2 = "at least doubles and passes 5,000 players on 2+ days"; scores saved under an older rule aren't percentages
 
 
@@ -205,16 +206,8 @@ def reasons(contrib, info, fmt, n=3):
 # ------------------------------------------------------------- scoring ---
 
 def _apply_iso(cal, p):
-    """Calibration: Platt scaling {"a", "b"} on the raw score's log-odds (smooth), capped to 1-97%."""
-    if not cal:
-        return max(0.01, min(0.97, p))
-    if isinstance(cal, dict):
-        z = math.log(max(p, 1e-6) / max(1 - p, 1e-6))
-        return max(0.01, min(0.97, _sig(cal["a"] * z + cal["b"])))
-    for ub, v in cal:  # older isotonic format
-        if p <= ub:
-            return max(0.01, min(0.97, v))
-    return max(0.01, min(0.97, cal[-1][1]))
+    """Calibration: raw score -> real chance (see learn.choose_calibration), capped to 1-97%."""
+    return L.apply_cal(cal, p)
 
 
 def platt(scores, labels, iters=2000, lr=0.05):
@@ -306,7 +299,7 @@ def calibrate_prior(db, today, ex=None):
         if h and h.get("auc") is not None:
             out.update({k: h[k] for k in ("auc", "lo", "hi", "base", "top") if k in h})
         if n >= C.TS_CAL_MIN_EXAMPLES and pos >= C.TS_CAL_MIN_POSITIVES and out["days"] >= C.TS_CAL_MIN_DAYS:
-            out["cal"] = platt([o[0] for o in oof], [o[1] for o in oof])
+            out["cal"], out["cal_check"] = L.choose_calibration([(o[0], o[1]) for o in oof])
     W.meta_set(db, "trend_prior", out)
     return out
 
@@ -332,7 +325,10 @@ def train(db, today, ex=None):
     model = L.attach_champion(model, ex, names, st, horizon=14, iters=400, l2=0.02)
     iso = None
     if model.get("oof") and 0 < sum(b for _, b in model["oof"]) < len(model["oof"]):
-        iso = platt([a for a, _ in model["oof"]], [b for _, b in model["oof"]])   # calibrated on honest predictions only
+        # Calibrated on honest predictions only. The correction (none / S-curve / stepwise) is chosen by how well each,
+        # fitted on the older predictions, matched what happened on the newer ones. The S-curve alone used to flatten
+        # the top end: scores of 50+ came true no more often than 25-49.
+        iso, st["cal"] = L.choose_calibration(model["oof"])
     model["median"] = med
     model["iso"] = iso
     st["trained"] = True
@@ -385,13 +381,18 @@ def update(db, state, today, ids, ctx):
     state["_ts"] = out
     state["ts"] = {u: v["score"] for u, v in out.items() if v["score"] >= 20}  # small, kept between runs for alerts
     state["ts_mode"] = "learned" if trusted else ("starting formula, calibrated" if cal else "starting formula")
+    era = [state["ts_mode"], CAL_VERSION]
+    since = W.meta_get(db, "ts_era", {}) or {}
+    if since.get("era") != era:           # the way scores are made changed: the live check restarts from today
+        W.meta_set(db, "ts_era", {"era": era, "since": today})
     state["ts_rule"] = RULE              # which definition these scores were made under (see calibrated())
     return len(out), st
 
 
-def live_check(db, today):
-    """How did the scores the bot actually SHOWED do? Uses snapshots 14-60 days old."""
-    ex = [e for e in labelled(db, today) if e["day"] >= _s(_d(today) - timedelta(days=60)) and e["shown"] is not None]
+def live_check(db, today, since=None):
+    """How did the scores the bot actually SHOWED do? Uses snapshots 14-60 days old (or made since `since`)."""
+    lo = max(since or "", _s(_d(today) - timedelta(days=60)))
+    ex = [e for e in labelled(db, today) if e["day"] >= lo and e["shown"] is not None]
     bands = {"50+": [], "25–49": [], "10–24": [], "under 10": []}
     for e in ex:
         s = 100 * e["shown"]
@@ -424,8 +425,20 @@ def weekly_lines(db, state, today):
             lines.append("  Not used yet: it has to pass that test and beat the starting formula first.")
     else:
         lines.append(f"• Learned model: not trained yet — {st.get('why', 'collecting outcomes')}")
+    cal_chk = st.get("cal") if mode == "learned" else pr.get("cal_check")
+    cl = L.calibration_line(cal_chk, "took off")
+    if cl:
+        lines.append("• " + cl)
     lc = live_check(db, today)
     if lc.get("bands"):
-        lines.append("• Scores as shown at the time: " + " · ".join(
+        lines.append("• Scores as shown at the time (last 60 days, all scoring methods): " + " · ".join(
             f"{b}: {v[0] * 100:.0f}% took off ({v[1]})" for b, v in lc["bands"].items()))
+    era = W.meta_get(db, "ts_era", {}) or {}
+    if era.get("since"):
+        now = live_check(db, today, since=era["since"])
+        if now.get("bands"):
+            lines.append(f"• Since the current method began ({era['since']}): " + " · ".join(
+                f"{b}: {v[0] * 100:.0f}% took off ({v[1]})" for b, v in now["bands"].items()))
+        else:
+            lines.append(f"• Scores made by the current method (since {era['since']}) are checked once they're 14 days old")
     return lines
