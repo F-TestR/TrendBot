@@ -1,71 +1,73 @@
-# Daily digest · 2026-12-23
+# Daily digest · 2026-12-24
 
-## 📊 Daily digest · Wed 23 Dec
+## 📊 Daily digest · Thu 24 Dec
 
-🚀 **Biggest riser:** [THE BLEAK](https://rowatcher.com/games/10781882949) — ×88.8 to 31.5K
-🧠 **Roblox likely to push next:** [OpenCraft (NEW SMP 🌎)](https://rowatcher.com/games/10779178117) — 84%
-🔥 **Hottest across platforms:** [(✂️) Cut To Fit ](https://rowatcher.com/games/10787551808) — heat 54
-⏱ **Most playtime per player:** [THATS NOT AUNTIE](https://rowatcher.com/games/10788077468) — 65 min/day
-🌱 **Theme to watch:** "titan" — 30%, 0 new games this week
-🔮 **Coming up:** Christmas (in 2 days) — 🌉 1 new Roblox game already
-📥 **Also flagged** (didn't make the day's 12 alert cards; strongest first): 📈 Entered Roblox's algorithm charts: [🛠️] Build Your Pixel Island!; 💥 Breakout: [✂️] Cut To Fit ; 🚀 Surging: Christmas Gun War; 🚀 Surging: THE BLEAK; 🌍 Climbing abroad first: [🩸] Deep Ice Fishing (+75 more)
-🎄 **Christmas season:** 20% of games are running Christmas events — growth, earnings and "trending" numbers are inflated by them; expect a broad dip when it ends
+⭐ **Highest Trend Score:** [Santa Doesn't Knock (HORROR)](https://rowatcher.com/games/10789991794) — **77** (looks like past breakouts, players ×20.9 vs last week)
+🚀 **Biggest riser:** [🎄Half Ragdoll](https://rowatcher.com/games/10786821804) — ×48.3 to 21.9K
+🧠 **Roblox likely to push next:** [Superhero Sim](https://www.roblox.com/games/126076748899817) — 79%
+📈 **Biggest forecast:** [🎄 Crash Down a Hill ⛰️](https://rowatcher.com/games/10778937218) — 20.3K now, more growth ahead (rough)
+🔥 **Hottest across platforms:** [(✂️) Cut To Fit ](https://rowatcher.com/games/10787551808) — heat 82
+⏱ **Most playtime per player:** [ Chop a Tree and Grow an Egg (🎄)](https://www.roblox.com/games/86473586185495) — 99 min/day
+🌱 **Theme to watch:** "winter" — 21%, 0 new games this week
+🔮 **Coming up:** Christmas (in 1 day) — 🌉 1 new Roblox game already
+📥 **Also flagged** (didn't make the day's 12 alert cards; strongest first): 🚀 Surging: 🕺Trending Emote Dance; 🚀 Surging: THE BLEAK; 🚀 Surging: 🎄Half Ragdoll; 🚀 Surging: 0 to 1000 mph; 🌍 Climbing abroad first: DEAD LINE (+75 more)
+🎄 **Christmas season:** 21% of games are running Christmas events — growth, earnings and "trending" numbers are inflated by them; expect a broad dip when it ends
 
-_5,564 games tracked · 413,789 game-days stored · comparing Tuesday with the same kind of day last week_
+_5,568 games tracked · 416,649 game-days stored · comparing Wednesday with the same kind of day last week_
 
 ## 🎮 Games to watch · ranked by Trend Score
 
-**38** · **[Santa Doesn't Knock (HORROR)](https://rowatcher.com/games/10789991794)** — 9.9K playing · 5d old · looks like past breakouts · players ×23.8 vs last week
-**38** · **[😈 Steal & Defend Pets](https://rowatcher.com/games/10780108863)** — 11.4K playing · 23d old · players ×7.9 vs last week · forecast: big rise ahead
-**38** · **[(✂️) Cut To Fit ](https://rowatcher.com/games/10787551808)** — 14.9K playing · 9d old · players ×21.0 vs last week · forecast: big rise ahead
-**38** · **[(🛍️) My Mall Empire](https://rowatcher.com/games/10780521896)** — 4.2K playing · 21d old · players ×8.1 vs last week · forecast: big rise ahead
-**38** · **[Superhero Sim](https://rowatcher.com/games/10786736060)** — 5.0K playing · 10d old · players ×9.0 vs last week · forecast: big rise ahead
-**38** · **[THE BLEAK](https://rowatcher.com/games/10781882949)** — 31.5K playing · 17d old · players ×88.8 vs last week · buzzing across platforms
-**38** · **[THATS NOT AUNTIE](https://rowatcher.com/games/10788077468)** — 5.9K playing · 8d old · players ×11.9 vs last week · buzzing across platforms
-**38** · **[M-M-S](https://rowatcher.com/games/10789891755)** — 2.4K playing · 5d old · players ×8.2 vs last week · buzzing across platforms
+**77** · **[Santa Doesn't Knock (HORROR)](https://rowatcher.com/games/10789991794)** — 10.0K playing · 6d old · looks like past breakouts · players ×20.9 vs last week
+**61** · **[(⚔️BACK) Lifesteal PVP](https://rowatcher.com/games/10792941680)** — 1.7K playing · 2d old · players ×4.5 vs last week · part of a wave ("pvp", 1 new games) · ⚠️ Roblox event boost
+**55** · **[Superhero Sim](https://www.roblox.com/games/126076748899817)** — 10.2K playing · 11d old · players ×17.9 vs last week · forecast: big rise ahead
+**55** · **[(🎉RELEASE🎉) Anime Incursions ](https://www.roblox.com/games/98761131900777)** — 5.5K playing · 8d old · players ×9.4 vs last week · charting abroad first (3 countries)
+**54** · **[(✂️) Cut To Fit ](https://rowatcher.com/games/10787551808)** — 13.5K playing · 10d old · players ×27.2 vs last week · 37 min played per player
+**52** · **[Christmas Gun War](https://rowatcher.com/games/10790378254)** — 1.9K playing · 5d old · players ×4.6 vs last week · part of a wave ("christmas", 1 new games)
+**51** · **[THATS NOT AUNTIE](https://rowatcher.com/games/10788077468)** — 7.5K playing · 9d old · players ×20.1 vs last week · 32 min played per player
+**50** · **[Throw Powers for Superheroes](https://www.roblox.com/games/98454842475541)** — 5.1K playing · 13d old · players ×15.5 vs last week · looks like past breakouts
 
 _Trend Score = how likely it is to at least double AND pass 5,000 players within 2 weeks, combining every signal · reasons = what pushed it up most · learned_
 
 ## 🌱 Trends
 
-🌱 "titan" · **30%** · 9 games, 0 new · 49.8K players
-🌱 "monkey" · **27%** · 6 games, 0 new · 62.1K players
-🌱 "Primate & Animal Attack Survival" · **22%** · 9 games, 0 new · 65.4K players
-🌱 "winter" · **20%** · 3 games, 0 new · 3.0K players
-🧬 "ragdoll" in 25 new titles: Extreme Ragdoll Zoo Tra…, [BACK] Ragdoll X, Ragdoll With Friends
-🧬 "tower" in 19 new titles: [🧀] Cheese Tower, Slap Happy Troll Tower ✋, ✨ Would You Rather: Glo…
-🧬 "build" in 17 new titles: Build Tutorial Houses, [UPDATE] Build an engine, Build a Garden Tower
-🖼️ Icon copies: Be An Assassin! ≈ One Block Horrors But…, [⚔️BACK] Unstable SMP… ≈ [NEW GAME IN GROUP] U…
+🌱 "winter" · **21%** · 3 games, 0 new · 3.2K players
+🌱 "monkey" · **20%** · 5 games, 0 new · 59.9K players
+🌱 "bear" · **15%** · 2 games, 0 new · 10.1K players
+🌱 "zombies" · **15%** · 8 games, 0 new · 12.5K players
+🧬 "ragdoll" in 24 new titles: Animal Ragdoll, [❄️ WINTER] Realistic R…, RPG Ragdoll Engine
+🧬 "build" in 19 new titles: Build Tutorial Houses, [UPDATE] Build an engine, Build a Garden Tower
+🧬 "tower" in 19 new titles: Tower of Jump, Would You Rather: Chibi…, Block Tower 🏠
 🌉 Reaching Roblox from outside: "doesn" (1)
-_…and 2 more_
+🎬 Rising in YouTube Shorts: "para", "gigante", "#99nightsintheforest", "pra", "#robloxviral"
+_…and 1 more_
 
 _🌱 theme model chance · 🧬 copy wave · 🌉 outside-Roblox word now in new games_
 
 ## 🔮 Coming up & outside Roblox
 
-🔮 **Avengers: Doomsday** · out 5 days ago · ✨ not on Roblox yet
-🔮 **Dune: Part Three** · out 5 days ago · ✨ not on Roblox yet
-🔮 **Avengers: Doomsday** · out 7 days ago · ✨ not on Roblox yet
-🔮 **Dune: Part Three** · out 8 days ago · ✨ not on Roblox yet
-🔮 **Eshref Tek** · out 8 days ago · ✨ not on Roblox yet
-🔮 **Proxies** · out 12 days ago · ✨ not on Roblox yet
+🔮 **Avengers: Doomsday** · out 8 days ago · ✨ not on Roblox yet
+🔮 **Dune: Part Three** · out 9 days ago · ✨ not on Roblox yet
+🔮 **Eshref Tek** · out 9 days ago · ✨ not on Roblox yet
+🔮 **Proxies** · out 13 days ago · ✨ not on Roblox yet
 🔮 **HOMELESS 1999** · date tbc · ✨ not on Roblox yet
-🔮 **Syco Realm Survival** · date tbc · 20 older Roblox games
-🎮 Steam climbers: Stardew Valley, Terraria, Left 4 Dead 2
-📚 Wikipedia spikes: Tommy DeVito (American f, The Legend of Zelda (fil, Rav Wilding
+🔮 **Syco Realm Survival** · date tbc · 19 older Roblox games
+🔮 **GTFOH** · date tbc · ✨ not on Roblox yet
+🔮 **Aresfront Demo** · date tbc · ✨ not on Roblox yet
+🎮 Steam climbers: Stardew Valley, Left 4 Dead 2, NARAKA: BLADEPOINT
+📚 Wikipedia spikes: Clint Eastwood filmograp, Scott Eastwood, Sondra Locke
 
 _✨ not on Roblox yet = first-mover chance · 🌉 already appearing in new Roblox games_
 
 ## 👀 Watchlist
 
-🔺 **[Sell Fries! (Anomaly)](https://www.roblox.com/games/94891079210424)** · 5.1K · +33% · ⏱64m
-🔺 **[Cat Battles](https://www.roblox.com/games/130906410042392)** · 3.1K · +12%
+🔺 **[Sell Fries! (Anomaly)](https://www.roblox.com/games/94891079210424)** · 5.4K · +43% · ⏱64m
+🔺 **[Cat Battles](https://www.roblox.com/games/130906410042392)** · 3.2K · +18%
 ▫️ Eat Everything In A Grocery Store · not in the top list yesterday
-🔺 **[Clone Baby Care (Anomaly)](https://www.roblox.com/games/87346021451395)** · 2.5K · +45% · ⏱42m
-▫️ **[What If Disasters](https://www.roblox.com/games/109440485612336)** · 1.7K · +3% · ⏱59m
-🔺 **[Facecard: Makeup Showdown](https://www.roblox.com/games/72293101527469)** · 4.8K · +13% · ⏱51m
-▫️ **[Kukirin Life](https://www.roblox.com/games/122840796290491)** · 2.3K · -1%
-🔺 **[Illegal Soccer](https://www.roblox.com/games/126987974021910)** · 37.9K · +21% · ⏱46m
-🔺 **[100 Days at Sea](https://www.roblox.com/games/70411440483149)** · 16.2K · +5% · ⏱70m
+🔺 **[Clone Baby Care (Anomaly)](https://www.roblox.com/games/87346021451395)** · 2.5K · +37% · ⏱42m
+▫️ **[What If Disasters](https://www.roblox.com/games/109440485612336)** · 1.7K · +4% · ⏱58m
+🔺 **[Facecard: Makeup Showdown](https://www.roblox.com/games/72293101527469)** · 5.0K · +21% · ⏱50m
+🔻 **[Kukirin Life](https://www.roblox.com/games/122840796290491)** · 2.1K · -7%
+🔺 **[Illegal Soccer](https://www.roblox.com/games/126987974021910)** · 38.0K · +20% · ⏱46m
+🔺 **[100 Days at Sea](https://www.roblox.com/games/70411440483149)** · 17.6K · +7% · ⏱69m
 
 _vs same day last week · RoWatcher 950/1,000 requests yesterday · live dashboard: https://f-testr.github.io/TrendBot/_
